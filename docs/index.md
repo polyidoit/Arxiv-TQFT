@@ -1,7 +1,15 @@
-> Automatically updated on 2026.11.29
+> Automatically updated on 2026.11.30
 
 ## TQFT, Topological order, Generalized symmetry
 
+|**2026-11-27**|**Robust Quantum Memory in Thermal Equilibrium**|Jiaxin Liu, Danyue Ma, Jiancheng Fang|[2611.36879](https://arxiv.org/abs/2611.36879)|null|
+|**2026-11-26**|**Non-abelian lattice chiral symmetry from continuous anyon chains**|Christian Copetti|[2611.36666](https://arxiv.org/abs/2611.36666)|null|
+|**2026-11-26**|**Fractionalized XY $^*$ criticality in bilayers with opposite magnetic flux**|Liangdong Hu, Matthew Yusuf, Jiangyuan Qian, Chao Han, Zlatko Papić, Liujun Zou, W. Zhu|[2611.36504](https://arxiv.org/abs/2611.36504)|null|
+|**2026-11-26**|**Parafermionic formulation of a one-dimensional generalized $N$ -state clock model**|Gustavo M. Yoshitome|[2611.36358](https://arxiv.org/abs/2611.36358)|null|
+|**2026-11-26**|**A Matrix Decomposition for Coalgebras with Applications to Antipode Formulas**|Ji-Wei He, Xiaojie Kong, Kangqiao Li|[2611.35530](https://arxiv.org/abs/2611.35530)|null|
+|**2026-11-26**|**Depth two and fiber functors**|Mainak Ghosh, Sebastien Palcoux|[2611.35477](https://arxiv.org/abs/2611.35477)|null|
+|**2026-11-25**|**From CFT Data to Thermal Observables and Back Again in 3d Ising**|A. Liam Fitzpatrick, Noah Ring|[2611.35090](https://arxiv.org/abs/2611.35090)|null|
+|**2026-11-25**|**The low energy limit of black holes coupled to a conformal field theory**|Ahmed Almheiri, Bingxin Lao, Juan Maldacena|[2611.35086](https://arxiv.org/abs/2611.35086)|null|
 |**2026-11-25**|**The type I conjecture for locally compact groups acting on trees**|Cyril Houdayer, Basile Morando|[2611.34793](https://arxiv.org/abs/2611.34793)|null|
 |**2026-11-25**|**Rényi multi-entropy from Riemann surfaces**|Kenya Tasuki|[2611.34715](https://arxiv.org/abs/2611.34715)|null|
 |**2026-11-25**|**Reconstructing massive quivers on a defect circle**|Ting-Kai Chen, Jin Chen|[2611.34129](https://arxiv.org/abs/2611.34129)|null|
