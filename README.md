@@ -2,7 +2,7 @@
 layout: default
 ---
 
-> Automatically updated on 2026.11.30
+> Automatically updated on 2026.12.01
 
 <details>
   <summary>Table of Contents</summary>
@@ -15,6 +15,10 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-27**|**Mixed-valence fractional Chern insulators and fractionalized Fermi liquid in a topologically trivial band**|Boran Zhou, Ya-Hui Zhang|[2611.37958](https://arxiv.org/abs/2611.37958)|null|
+|**2026-11-27**|**Tilting the Three-Dimensional Toric Code for Distance-Optimal Lattices and Their Memory Costs**|Xiang Zou|[2611.37781](https://arxiv.org/abs/2611.37781)|null|
+|**2026-11-27**|**Algebraic Framework and Optimal Thresholds for Topological Codes in Spacetime**|Bai-Bo Wang, Ji-Ze Xu, Hai-Jun Liao, Hao Song, Ke Liu|[2611.37575](https://arxiv.org/abs/2611.37575)|null|
+|**2026-11-27**|**Peripheral Poisson boundary under compositions and convex combinations**|B. V. Rajarama Bhat, Astrid Dias|[2611.37356](https://arxiv.org/abs/2611.37356)|null|
 |**2026-11-27**|**Robust Quantum Memory in Thermal Equilibrium**|Jiaxin Liu, Danyue Ma, Jiancheng Fang|[2611.36879](https://arxiv.org/abs/2611.36879)|null|
 |**2026-11-26**|**Non-abelian lattice chiral symmetry from continuous anyon chains**|Christian Copetti|[2611.36666](https://arxiv.org/abs/2611.36666)|null|
 |**2026-11-26**|**Fractionalized XY $^*$ criticality in bilayers with opposite magnetic flux**|Liangdong Hu, Matthew Yusuf, Jiangyuan Qian, Chao Han, Zlatko Papić, Liujun Zou, W. Zhu|[2611.36504](https://arxiv.org/abs/2611.36504)|null|
@@ -3313,5 +3317,5 @@ layout: default
 |**2018-08-06**|**Quantum Field Theory of X-Cube Fracton Topological Order and Robust Degeneracy from Geometry**|Kevin Slagle, Yong Baek Kim|[1708.04619](https://arxiv.org/abs/1708.04619)|null|
 |**2020-04-28**|**K3 en route From Geometry to Conformal Field Theory**|Katrin Wendland|[1503.08426](https://arxiv.org/abs/1503.08426)|null|
 
-<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
 

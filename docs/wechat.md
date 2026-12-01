@@ -1,4 +1,4 @@
-> Automatically updated on 2026.11.30
+> Automatically updated on 2026.12.01
 
 <details>
   <summary>Table of Contents</summary>
@@ -9,6 +9,10 @@
 
 ## TQFT, Topological order, Generalized symmetry
 
+- 2026-11-27, **Mixed-valence fractional Chern insulators and fractionalized Fermi liquid in a topologically trivial band**, Boran Zhou, Ya-Hui Zhang, Paper: [https://arxiv.org/abs/2611.37958](https://arxiv.org/abs/2611.37958)
+- 2026-11-27, **Tilting the Three-Dimensional Toric Code for Distance-Optimal Lattices and Their Memory Costs**, Xiang Zou, Paper: [https://arxiv.org/abs/2611.37781](https://arxiv.org/abs/2611.37781), 16+16 pages, 9 figures
+- 2026-11-27, **Algebraic Framework and Optimal Thresholds for Topological Codes in Spacetime**, Bai-Bo Wang, Ji-Ze Xu, Hai-Jun Liao, Hao Song, Ke Liu, Paper: [https://arxiv.org/abs/2611.37575](https://arxiv.org/abs/2611.37575), 6+21 pages, 2+5 figures, 1+1 tables
+- 2026-11-27, **Peripheral Poisson boundary under compositions and convex combinations**, B. V. Rajarama Bhat, Astrid Dias, Paper: [https://arxiv.org/abs/2611.37356](https://arxiv.org/abs/2611.37356), 26 pages
 - 2026-11-27, **Robust Quantum Memory in Thermal Equilibrium**, Jiaxin Liu, Danyue Ma, Jiancheng Fang, Paper: [https://arxiv.org/abs/2611.36879](https://arxiv.org/abs/2611.36879)
 - 2026-11-26, **Non-abelian lattice chiral symmetry from continuous anyon chains**, Christian Copetti, Paper: [https://arxiv.org/abs/2611.36666](https://arxiv.org/abs/2611.36666), 12 pages + appendices
 - 2026-11-26, **Fractionalized XY $^*$ criticality in bilayers with opposite magnetic flux**, Liangdong Hu, Matthew Yusuf, Jiangyuan Qian, Chao Han, Zlatko Papić, Liujun Zou, W. Zhu, Paper: [https://arxiv.org/abs/2611.36504](https://arxiv.org/abs/2611.36504), 21 pages, 17 figures
@@ -2514,5 +2518,5 @@
 - 2018-08-06, **Quantum Field Theory of X-Cube Fracton Topological Order and Robust Degeneracy from Geometry**, Kevin Slagle, Yong Baek Kim, Paper: [https://arxiv.org/abs/1708.04619](https://arxiv.org/abs/1708.04619), 14+6 pages, 8+3 figures; v5 fixes errors in eq 44-45; talk: http://www.perimeterinstitute.ca/videos/beyond-topological-order-fractons-and-their-field-theory
 - 2020-04-28, **K3 en route From Geometry to Conformal Field Theory**, Katrin Wendland, Paper: [https://arxiv.org/abs/1503.08426](https://arxiv.org/abs/1503.08426), 39 pages, no figures; lecture notes for the author's contribution to the 2013 Summer School "Geometric, Algebraic and Topological Methods for Quantum Field Theory" in Villa de Leyva, Colombia
 
-<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
 
