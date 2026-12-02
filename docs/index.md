@@ -1,4 +1,4 @@
-> Automatically updated on 2026.12.01
+> Automatically updated on 2026.12.02
 
 ## TQFT, Topological order, Generalized symmetry
 
