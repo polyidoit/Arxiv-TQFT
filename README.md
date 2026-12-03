@@ -2,7 +2,7 @@
 layout: default
 ---
 
-> Automatically updated on 2026.12.02
+> Automatically updated on 2026.12.03
 
 <details>
   <summary>Table of Contents</summary>
@@ -15,6 +15,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**Branched covers of Riemann sphere and some identities for twisted intertwining operators in nonabelian orbifold CFT**|Jishen Du|[2612.04320](https://arxiv.org/abs/2612.04320)|null|
+|**2026-12-02**|**Discrete Symmetry Resolved Spectral Universality at Large Spin**|Indranil Dey|[2612.04290](https://arxiv.org/abs/2612.04290)|null|
+|**2026-12-02**|**Liouville theory on arbitrary surfaces and Virasoro crossing kernels**|Scott Collier, Lorenz Eberhardt, Victor A. Rodriguez|[2612.03690](https://arxiv.org/abs/2612.03690)|null|
+|**2026-12-02**|**Central sequences and McDuff decompositions of the Thompson group factor**|Baojie Jiang, Wenming Wu|[2612.03653](https://arxiv.org/abs/2612.03653)|null|
+|**2026-12-02**|**Approximate Haag duality is almost exact**|Ruizhi Liu, Lauritz van Luijk, Pieter Naaijkens, Yoshiko Ogata, Alexander Stottmeister, Daniel Wallick, Henrik Wilming|[2612.03617](https://arxiv.org/abs/2612.03617)|null|
+|**2026-12-02**|**Leaf-restriction Hopf algebras on reduced forests and nested cumulants**|Xing Gao, Yong Yu|[2612.03509](https://arxiv.org/abs/2612.03509)|null|
+|**2026-12-02**|**Non-invertible Symmetries and Emergent Maxwell Theories in $\mathbb{Z}_N$ Lattice Gauge Theories**|Satoshi Yamaguchi|[2612.03296](https://arxiv.org/abs/2612.03296)|null|
+|**2026-12-02**|**Pertinency, Prime Smash Products, and Auslander Isomorphisms for Graded Algebras**|Haonan Li, Ruipeng Zhu|[2612.03241](https://arxiv.org/abs/2612.03241)|null|
+|**2026-12-02**|**Bacterial colonies with deformable cells: Order, defects, and persistent homology**|Hiroshi Horii, Anupam Sengupta|[2612.03157](https://arxiv.org/abs/2612.03157)|null|
+|**2026-12-02**|**Hyperuniformity Disrupts Collective Softness and Delays Yielding in Disordered Solids**|Zhiyuan Huang, Chonhei Lo, Erdal C. Oğuz, Limei Xu|[2612.03127](https://arxiv.org/abs/2612.03127)|null|
 |**2026-11-27**|**Mixed-valence fractional Chern insulators and fractionalized Fermi liquid in a topologically trivial band**|Boran Zhou, Ya-Hui Zhang|[2611.37958](https://arxiv.org/abs/2611.37958)|null|
 |**2026-11-27**|**Tilting the Three-Dimensional Toric Code for Distance-Optimal Lattices and Their Memory Costs**|Xiang Zou|[2611.37781](https://arxiv.org/abs/2611.37781)|null|
 |**2026-11-27**|**Algebraic Framework and Optimal Thresholds for Topological Codes in Spacetime**|Bai-Bo Wang, Ji-Ze Xu, Hai-Jun Liao, Hao Song, Ke Liu|[2611.37575](https://arxiv.org/abs/2611.37575)|null|
@@ -3317,5 +3327,5 @@ layout: default
 |**2018-08-06**|**Quantum Field Theory of X-Cube Fracton Topological Order and Robust Degeneracy from Geometry**|Kevin Slagle, Yong Baek Kim|[1708.04619](https://arxiv.org/abs/1708.04619)|null|
 |**2020-04-28**|**K3 en route From Geometry to Conformal Field Theory**|Katrin Wendland|[1503.08426](https://arxiv.org/abs/1503.08426)|null|
 
-<p align=right>(<a href=#updated-on-20261202>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
 

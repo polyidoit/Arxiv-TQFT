@@ -1,4 +1,4 @@
-> Automatically updated on 2026.12.02
+> Automatically updated on 2026.12.03
 
 <details>
   <summary>Table of Contents</summary>
@@ -9,6 +9,16 @@
 
 ## TQFT, Topological order, Generalized symmetry
 
+- 2026-12-02, **Branched covers of Riemann sphere and some identities for twisted intertwining operators in nonabelian orbifold CFT**, Jishen Du, Paper: [https://arxiv.org/abs/2612.04320](https://arxiv.org/abs/2612.04320)
+- 2026-12-02, **Discrete Symmetry Resolved Spectral Universality at Large Spin**, Indranil Dey, Paper: [https://arxiv.org/abs/2612.04290](https://arxiv.org/abs/2612.04290), 82 pages, 2 figures
+- 2026-12-02, **Liouville theory on arbitrary surfaces and Virasoro crossing kernels**, Scott Collier, Lorenz Eberhardt, Victor A. Rodriguez, Paper: [https://arxiv.org/abs/2612.03690](https://arxiv.org/abs/2612.03690), 72 pages + appendices
+- 2026-12-02, **Central sequences and McDuff decompositions of the Thompson group factor**, Baojie Jiang, Wenming Wu, Paper: [https://arxiv.org/abs/2612.03653](https://arxiv.org/abs/2612.03653)
+- 2026-12-02, **Approximate Haag duality is almost exact**, Ruizhi Liu, Lauritz van Luijk, Pieter Naaijkens, Yoshiko Ogata, Alexander Stottmeister, Daniel Wallick, Henrik Wilming, Paper: [https://arxiv.org/abs/2612.03617](https://arxiv.org/abs/2612.03617), 27 pages, 7 figures. Comments welcome!
+- 2026-12-02, **Leaf-restriction Hopf algebras on reduced forests and nested cumulants**, Xing Gao, Yong Yu, Paper: [https://arxiv.org/abs/2612.03509](https://arxiv.org/abs/2612.03509), 25 pages
+- 2026-12-02, **Non-invertible Symmetries and Emergent Maxwell Theories in $\mathbb{Z}_N$ Lattice Gauge Theories**, Satoshi Yamaguchi, Paper: [https://arxiv.org/abs/2612.03296](https://arxiv.org/abs/2612.03296), 17 pages, 4 figures
+- 2026-12-02, **Pertinency, Prime Smash Products, and Auslander Isomorphisms for Graded Algebras**, Haonan Li, Ruipeng Zhu, Paper: [https://arxiv.org/abs/2612.03241](https://arxiv.org/abs/2612.03241), 16 pages
+- 2026-12-02, **Bacterial colonies with deformable cells: Order, defects, and persistent homology**, Hiroshi Horii, Anupam Sengupta, Paper: [https://arxiv.org/abs/2612.03157](https://arxiv.org/abs/2612.03157), 17 pages, 12 figures
+- 2026-12-02, **Hyperuniformity Disrupts Collective Softness and Delays Yielding in Disordered Solids**, Zhiyuan Huang, Chonhei Lo, Erdal C. Oğuz, Limei Xu, Paper: [https://arxiv.org/abs/2612.03127](https://arxiv.org/abs/2612.03127), 23 pages, 4 figures; Supplementary Material included (28 pages, 10 figures). Submitted to Chinese Physics B
 - 2026-11-27, **Mixed-valence fractional Chern insulators and fractionalized Fermi liquid in a topologically trivial band**, Boran Zhou, Ya-Hui Zhang, Paper: [https://arxiv.org/abs/2611.37958](https://arxiv.org/abs/2611.37958)
 - 2026-11-27, **Tilting the Three-Dimensional Toric Code for Distance-Optimal Lattices and Their Memory Costs**, Xiang Zou, Paper: [https://arxiv.org/abs/2611.37781](https://arxiv.org/abs/2611.37781), 16+16 pages, 9 figures
 - 2026-11-27, **Algebraic Framework and Optimal Thresholds for Topological Codes in Spacetime**, Bai-Bo Wang, Ji-Ze Xu, Hai-Jun Liao, Hao Song, Ke Liu, Paper: [https://arxiv.org/abs/2611.37575](https://arxiv.org/abs/2611.37575), 6+21 pages, 2+5 figures, 1+1 tables
@@ -2518,5 +2528,5 @@
 - 2018-08-06, **Quantum Field Theory of X-Cube Fracton Topological Order and Robust Degeneracy from Geometry**, Kevin Slagle, Yong Baek Kim, Paper: [https://arxiv.org/abs/1708.04619](https://arxiv.org/abs/1708.04619), 14+6 pages, 8+3 figures; v5 fixes errors in eq 44-45; talk: http://www.perimeterinstitute.ca/videos/beyond-topological-order-fractons-and-their-field-theory
 - 2020-04-28, **K3 en route From Geometry to Conformal Field Theory**, Katrin Wendland, Paper: [https://arxiv.org/abs/1503.08426](https://arxiv.org/abs/1503.08426), 39 pages, no figures; lecture notes for the author's contribution to the 2013 Summer School "Geometric, Algebraic and Topological Methods for Quantum Field Theory" in Villa de Leyva, Colombia
 
-<p align=right>(<a href=#updated-on-20261202>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
 
