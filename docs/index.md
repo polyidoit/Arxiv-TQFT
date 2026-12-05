@@ -1,7 +1,17 @@
-> Automatically updated on 2026.12.04
+> Automatically updated on 2026.12.05
 
 ## TQFT, Topological order, Generalized symmetry
 
+|**2026-12-03**|**Pointed Hopf algebras over non-abelian groups with decomposable braidings, II**|Iván Angiono, Omar Steven Gutiérrez|[2612.06253](https://arxiv.org/abs/2612.06253)|null|
+|**2026-12-03**|**BMS Charges from the $\mathrm{AdS}_4$ Boundary Stress Tensor**|David A. Lowe, Yiru Wang, Juanyi Yang|[2612.06194](https://arxiv.org/abs/2612.06194)|null|
+|**2026-12-03**|**An Enriques Orbifold of the GTVW K3 Model from odd $\mathbb Z_4$ codes**|Rajae Sammani, Abdellah Sebbar|[2612.06187](https://arxiv.org/abs/2612.06187)|null|
+|**2026-12-03**|**Symmetry-Driven Electrical Control of Majorana Fusion and Braiding via Altermagnetism**|Wei Tu, Richang Huang, Ziye Zhu, Xunkai Duan, Yongliang Hu, Xianzhang Chen, Wei Qin, Zhenyu Zhang, Tong Zhou|[2612.06080](https://arxiv.org/abs/2612.06080)|null|
+|**2026-12-03**|**From Steiner trees to exact maximum-likelihood decoding of the gross code: an explicit PEPS representation of bivariate bicycle codes and its applications**|Chao Xu, Mingxin He, Yifei Wang, Yingfei Gu|[2612.05901](https://arxiv.org/abs/2612.05901)|null|
+|**2026-12-03**|**From Lie Superalgebra Root Lattices to Generalized Narain-Chern-Simons Theory**|El Hassan Saidi|[2612.05626](https://arxiv.org/abs/2612.05626)|null|
+|**2026-12-03**|**Bell inequalities in quantum networks for commuting von Neumann algebras: models, maximal violation, and applications into QFT**|Shuyuan Yang, Jinchuan Hou, Kan He|[2612.05592](https://arxiv.org/abs/2612.05592)|null|
+|**2026-12-03**|**IRIS: State distinguishability on von Neumann algebras and axiomatic characterisations of relative entropy**|Markus B. Fröb, Gandalf Lechner|[2612.05431](https://arxiv.org/abs/2612.05431)|null|
+|**2026-12-03**|**Inverse Spectral Theory of Measure Sturm-Liouville Problems**|Min Zhao, Jiangang Qi, Xiao Chen|[2612.05406](https://arxiv.org/abs/2612.05406)|null|
+|**2026-12-03**|**Fermi Gas Formalism for 3D Super Chern-Simons Theories of Classical Affine Dynkin Quivers**|Sanefumi Moriyama, Makoto Terashita|[2612.04998](https://arxiv.org/abs/2612.04998)|null|
 |**2026-12-02**|**Branched covers of Riemann sphere and some identities for twisted intertwining operators in nonabelian orbifold CFT**|Jishen Du|[2612.04320](https://arxiv.org/abs/2612.04320)|null|
 |**2026-12-02**|**Discrete Symmetry Resolved Spectral Universality at Large Spin**|Indranil Dey|[2612.04290](https://arxiv.org/abs/2612.04290)|null|
 |**2026-12-02**|**Liouville theory on arbitrary surfaces and Virasoro crossing kernels**|Scott Collier, Lorenz Eberhardt, Victor A. Rodriguez|[2612.03690](https://arxiv.org/abs/2612.03690)|null|

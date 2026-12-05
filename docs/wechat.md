@@ -1,4 +1,4 @@
-> Automatically updated on 2026.12.04
+> Automatically updated on 2026.12.05
 
 <details>
   <summary>Table of Contents</summary>
@@ -9,6 +9,16 @@
 
 ## TQFT, Topological order, Generalized symmetry
 
+- 2026-12-03, **Pointed Hopf algebras over non-abelian groups with decomposable braidings, II**, Iván Angiono, Omar Steven Gutiérrez, Paper: [https://arxiv.org/abs/2612.06253](https://arxiv.org/abs/2612.06253), 47 pages
+- 2026-12-03, **BMS Charges from the $\mathrm{AdS}_4$ Boundary Stress Tensor**, David A. Lowe, Yiru Wang, Juanyi Yang, Paper: [https://arxiv.org/abs/2612.06194](https://arxiv.org/abs/2612.06194), 33 pages
+- 2026-12-03, **An Enriques Orbifold of the GTVW K3 Model from odd $\mathbb Z_4$ codes**, Rajae Sammani, Abdellah Sebbar, Paper: [https://arxiv.org/abs/2612.06187](https://arxiv.org/abs/2612.06187)
+- 2026-12-03, **Symmetry-Driven Electrical Control of Majorana Fusion and Braiding via Altermagnetism**, Wei Tu, Richang Huang, Ziye Zhu, Xunkai Duan, Yongliang Hu, Xianzhang Chen, Wei Qin, Zhenyu Zhang, Tong Zhou, Paper: [https://arxiv.org/abs/2612.06080](https://arxiv.org/abs/2612.06080)
+- 2026-12-03, **From Steiner trees to exact maximum-likelihood decoding of the gross code: an explicit PEPS representation of bivariate bicycle codes and its applications**, Chao Xu, Mingxin He, Yifei Wang, Yingfei Gu, Paper: [https://arxiv.org/abs/2612.05901](https://arxiv.org/abs/2612.05901), 12 pages, 12 figures
+- 2026-12-03, **From Lie Superalgebra Root Lattices to Generalized Narain-Chern-Simons Theory**, El Hassan Saidi, Paper: [https://arxiv.org/abs/2612.05626](https://arxiv.org/abs/2612.05626), LaTeX, 62 pages, 21 figures
+- 2026-12-03, **Bell inequalities in quantum networks for commuting von Neumann algebras: models, maximal violation, and applications into QFT**, Shuyuan Yang, Jinchuan Hou, Kan He, Paper: [https://arxiv.org/abs/2612.05592](https://arxiv.org/abs/2612.05592)
+- 2026-12-03, **IRIS: State distinguishability on von Neumann algebras and axiomatic characterisations of relative entropy**, Markus B. Fröb, Gandalf Lechner, Paper: [https://arxiv.org/abs/2612.05431](https://arxiv.org/abs/2612.05431), 40 pages, various figures. Comments are welcome!
+- 2026-12-03, **Inverse Spectral Theory of Measure Sturm-Liouville Problems**, Min Zhao, Jiangang Qi, Xiao Chen, Paper: [https://arxiv.org/abs/2612.05406](https://arxiv.org/abs/2612.05406)
+- 2026-12-03, **Fermi Gas Formalism for 3D Super Chern-Simons Theories of Classical Affine Dynkin Quivers**, Sanefumi Moriyama, Makoto Terashita, Paper: [https://arxiv.org/abs/2612.04998](https://arxiv.org/abs/2612.04998), 55 pages
 - 2026-12-02, **Branched covers of Riemann sphere and some identities for twisted intertwining operators in nonabelian orbifold CFT**, Jishen Du, Paper: [https://arxiv.org/abs/2612.04320](https://arxiv.org/abs/2612.04320)
 - 2026-12-02, **Discrete Symmetry Resolved Spectral Universality at Large Spin**, Indranil Dey, Paper: [https://arxiv.org/abs/2612.04290](https://arxiv.org/abs/2612.04290), 82 pages, 2 figures
 - 2026-12-02, **Liouville theory on arbitrary surfaces and Virasoro crossing kernels**, Scott Collier, Lorenz Eberhardt, Victor A. Rodriguez, Paper: [https://arxiv.org/abs/2612.03690](https://arxiv.org/abs/2612.03690), 72 pages + appendices
@@ -2528,5 +2538,5 @@
 - 2018-08-06, **Quantum Field Theory of X-Cube Fracton Topological Order and Robust Degeneracy from Geometry**, Kevin Slagle, Yong Baek Kim, Paper: [https://arxiv.org/abs/1708.04619](https://arxiv.org/abs/1708.04619), 14+6 pages, 8+3 figures; v5 fixes errors in eq 44-45; talk: http://www.perimeterinstitute.ca/videos/beyond-topological-order-fractons-and-their-field-theory
 - 2020-04-28, **K3 en route From Geometry to Conformal Field Theory**, Katrin Wendland, Paper: [https://arxiv.org/abs/1503.08426](https://arxiv.org/abs/1503.08426), 39 pages, no figures; lecture notes for the author's contribution to the 2013 Summer School "Geometric, Algebraic and Topological Methods for Quantum Field Theory" in Villa de Leyva, Colombia
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
