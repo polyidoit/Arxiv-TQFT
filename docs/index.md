@@ -2,6 +2,16 @@
 
 ## TQFT, Topological order, Generalized symmetry
 
+|**2026-12-07**|**Rotating conformal boundaries in gravity: locality and vanishing Weyl anomalies**|Damián A. Galante, Robert C. Myers, Bruno Sivilotti, Themistocles Zikopoulos|[2612.11659](https://arxiv.org/abs/2612.11659)|null|
+|**2026-12-07**|**Building the Maldacena-Ludwig Wall by Condensing Twist Fields**|Boris De Vos, Tokiro Numasawa, Masataka Watanabe, Atsushi Ueda|[2612.11524](https://arxiv.org/abs/2612.11524)|null|
+|**2026-12-07**|**On charged sectors and entropy in QFT**|Roberto Longo, Paolo Palumbo|[2612.11352](https://arxiv.org/abs/2612.11352)|null|
+|**2026-12-07**|**Examples of property (T) II $_1$ factors with nontrivial fundamental groups**|Yuhei Suzuki|[2612.11177](https://arxiv.org/abs/2612.11177)|null|
+|**2026-12-07**|**Learning Emergent Many-Body Defect Interactions through Equivariant Graph Neural Networks**|Samuel Z Khiangte, Soumyadeep Mondal, Sumantra Sarkar|[2612.10808](https://arxiv.org/abs/2612.10808)|null|
+|**2026-12-07**|**Sharp weighted endpoints for the spherical Szegő projection and related singular integrals**|Chunxu Xu|[2612.10673](https://arxiv.org/abs/2612.10673)|null|
+|**2026-12-07**|**Machine learning zero clustering across the fractional quantum Hall transition**|Dan Ye, Jie Li, Shanni Xie, Wenjun Xiong, Zi-Xiang Hu|[2612.10595](https://arxiv.org/abs/2612.10595)|null|
+|**2026-12-07**|**Unraveling the structure of topological entanglement entropy through irreducible correlations**|Le-Yi Lu, D. L. Zhou|[2612.10265](https://arxiv.org/abs/2612.10265)|null|
+|**2026-12-06**|**Sequential circuits for topological defect line junctions**|Kane Fanning, Fei Yan, Aditi Mitra|[2612.09797](https://arxiv.org/abs/2612.09797)|null|
+|**2026-12-06**|**Differential operators for the graded Farahat--Higman algebra and the Hilbert scheme of the plane**|Jean-Yves Thibon|[2612.09716](https://arxiv.org/abs/2612.09716)|null|
 |**2026-12-03**|**Pointed Hopf algebras over non-abelian groups with decomposable braidings, II**|Iván Angiono, Omar Steven Gutiérrez|[2612.06253](https://arxiv.org/abs/2612.06253)|null|
 |**2026-12-03**|**BMS Charges from the $\mathrm{AdS}_4$ Boundary Stress Tensor**|David A. Lowe, Yiru Wang, Juanyi Yang|[2612.06194](https://arxiv.org/abs/2612.06194)|null|
 |**2026-12-03**|**An Enriques Orbifold of the GTVW K3 Model from odd $\mathbb Z_4$ codes**|Rajae Sammani, Abdellah Sebbar|[2612.06187](https://arxiv.org/abs/2612.06187)|null|

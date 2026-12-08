@@ -9,6 +9,16 @@
 
 ## TQFT, Topological order, Generalized symmetry
 
+- 2026-12-07, **Rotating conformal boundaries in gravity: locality and vanishing Weyl anomalies**, Damián A. Galante, Robert C. Myers, Bruno Sivilotti, Themistocles Zikopoulos, Paper: [https://arxiv.org/abs/2612.11659](https://arxiv.org/abs/2612.11659), 5 pages + Supplemental Material
+- 2026-12-07, **Building the Maldacena-Ludwig Wall by Condensing Twist Fields**, Boris De Vos, Tokiro Numasawa, Masataka Watanabe, Atsushi Ueda, Paper: [https://arxiv.org/abs/2612.11524](https://arxiv.org/abs/2612.11524)
+- 2026-12-07, **On charged sectors and entropy in QFT**, Roberto Longo, Paolo Palumbo, Paper: [https://arxiv.org/abs/2612.11352](https://arxiv.org/abs/2612.11352), 14 pages
+- 2026-12-07, **Examples of property (T) II $_1$ factors with nontrivial fundamental groups**, Yuhei Suzuki, Paper: [https://arxiv.org/abs/2612.11177](https://arxiv.org/abs/2612.11177), 5 pages
+- 2026-12-07, **Learning Emergent Many-Body Defect Interactions through Equivariant Graph Neural Networks**, Samuel Z Khiangte, Soumyadeep Mondal, Sumantra Sarkar, Paper: [https://arxiv.org/abs/2612.10808](https://arxiv.org/abs/2612.10808), In this work we use Graph Neural Networks to understand interactions between integer topological defects in contractile polar active systems
+- 2026-12-07, **Sharp weighted endpoints for the spherical Szegő projection and related singular integrals**, Chunxu Xu, Paper: [https://arxiv.org/abs/2612.10673](https://arxiv.org/abs/2612.10673)
+- 2026-12-07, **Machine learning zero clustering across the fractional quantum Hall transition**, Dan Ye, Jie Li, Shanni Xie, Wenjun Xiong, Zi-Xiang Hu, Paper: [https://arxiv.org/abs/2612.10595](https://arxiv.org/abs/2612.10595)
+- 2026-12-07, **Unraveling the structure of topological entanglement entropy through irreducible correlations**, Le-Yi Lu, D. L. Zhou, Paper: [https://arxiv.org/abs/2612.10265](https://arxiv.org/abs/2612.10265), 7 pages,3 figures
+- 2026-12-06, **Sequential circuits for topological defect line junctions**, Kane Fanning, Fei Yan, Aditi Mitra, Paper: [https://arxiv.org/abs/2612.09797](https://arxiv.org/abs/2612.09797)
+- 2026-12-06, **Differential operators for the graded Farahat--Higman algebra and the Hilbert scheme of the plane**, Jean-Yves Thibon, Paper: [https://arxiv.org/abs/2612.09716](https://arxiv.org/abs/2612.09716), 82 pages
 - 2026-12-03, **Pointed Hopf algebras over non-abelian groups with decomposable braidings, II**, Iván Angiono, Omar Steven Gutiérrez, Paper: [https://arxiv.org/abs/2612.06253](https://arxiv.org/abs/2612.06253), 47 pages
 - 2026-12-03, **BMS Charges from the $\mathrm{AdS}_4$ Boundary Stress Tensor**, David A. Lowe, Yiru Wang, Juanyi Yang, Paper: [https://arxiv.org/abs/2612.06194](https://arxiv.org/abs/2612.06194), 33 pages
 - 2026-12-03, **An Enriques Orbifold of the GTVW K3 Model from odd $\mathbb Z_4$ codes**, Rajae Sammani, Abdellah Sebbar, Paper: [https://arxiv.org/abs/2612.06187](https://arxiv.org/abs/2612.06187)
