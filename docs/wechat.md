@@ -1,4 +1,4 @@
-> Automatically updated on 2026.12.08
+> Automatically updated on 2026.12.09
 
 <details>
   <summary>Table of Contents</summary>
@@ -9,6 +9,16 @@
 
 ## TQFT, Topological order, Generalized symmetry
 
+- 2026-12-08, **Multivector field symmetries, conserved charges, and Noether's theorem**, Manuel de León, Marco D. Maceda, Jordi Gaset, Rubén Izquierdo-López, Paper: [https://arxiv.org/abs/2612.13290](https://arxiv.org/abs/2612.13290)
+- 2026-12-08, **Two graded terminal bialgebras**, Lo{ï}c Foissy, Paper: [https://arxiv.org/abs/2612.13228](https://arxiv.org/abs/2612.13228)
+- 2026-12-08, **Modular Spread Complexity in Intrinsic Topological Order: Extinction Rules and Level-Rank Duality**, Sogen Ikegami, Yukitoshi Motome, Paper: [https://arxiv.org/abs/2612.13164](https://arxiv.org/abs/2612.13164), 30 pages + 11 pages. Comments are welcome!
+- 2026-12-08, **Full conformal field theory of two-dimensional critical loop models**, Gefei Cai, Jesper Lykke Jacobsen, Shengzhi Jin, Paul Roux, Hubert Saleur, Xin Sun, Baojun Wu, Zijie Zhuang, Paper: [https://arxiv.org/abs/2612.13145](https://arxiv.org/abs/2612.13145), 5 pages
+- 2026-12-08, **Three-Dimensional Imaging Reveals Heterogeneous Topological String Networks in Dysprosium Indate**, David Serban, Mansoor Nellikkal, Katharina Wolk, Jan Schultheiß, Dennis Meier, Aly Abdeldaim, Alessandro Bombardi, Marcus C. Newton, Paper: [https://arxiv.org/abs/2612.13122](https://arxiv.org/abs/2612.13122)
+- 2026-12-08, **Bijectivity of the antipode and Gorenstein properties of noetherian braided Hopf algebras**, Kuok Fai Chao, Xinan Dai, Feng Xu, Paper: [https://arxiv.org/abs/2612.12991](https://arxiv.org/abs/2612.12991)
+- 2026-12-08, **Hopf Quotients of Iterated Hopf Ore Extensions and Prime-Index Towers**, Rongchuan Xiong, Naihong Hu, Paper: [https://arxiv.org/abs/2612.12988](https://arxiv.org/abs/2612.12988), 21 pages
+- 2026-12-08, **Non-equilibrium dynamics in exactly solvable smooth Floquet-driven CFTs**, Akihiro Miyata, Masahiro Nozaki, Yu-Xuan Zhang, Paper: [https://arxiv.org/abs/2612.12873](https://arxiv.org/abs/2612.12873), 53 pages + 14 pages of appendices, 17 figures, 2 tables
+- 2026-12-08, **Tensor products of maximal injective subalgebras**, Lu Cui, Minghui Ma, Paper: [https://arxiv.org/abs/2612.12866](https://arxiv.org/abs/2612.12866)
+- 2026-12-08, **Jordan Reconstruction from Lattices of Affiliated Subspaces**, Indrajit Ghosh, Paper: [https://arxiv.org/abs/2612.12485](https://arxiv.org/abs/2612.12485), 35 pages. Comments are welcomed!
 - 2026-12-07, **Rotating conformal boundaries in gravity: locality and vanishing Weyl anomalies**, Damián A. Galante, Robert C. Myers, Bruno Sivilotti, Themistocles Zikopoulos, Paper: [https://arxiv.org/abs/2612.11659](https://arxiv.org/abs/2612.11659), 5 pages + Supplemental Material
 - 2026-12-07, **Building the Maldacena-Ludwig Wall by Condensing Twist Fields**, Boris De Vos, Tokiro Numasawa, Masataka Watanabe, Atsushi Ueda, Paper: [https://arxiv.org/abs/2612.11524](https://arxiv.org/abs/2612.11524)
 - 2026-12-07, **On charged sectors and entropy in QFT**, Roberto Longo, Paolo Palumbo, Paper: [https://arxiv.org/abs/2612.11352](https://arxiv.org/abs/2612.11352), 14 pages
@@ -2548,5 +2558,5 @@
 - 2018-08-06, **Quantum Field Theory of X-Cube Fracton Topological Order and Robust Degeneracy from Geometry**, Kevin Slagle, Yong Baek Kim, Paper: [https://arxiv.org/abs/1708.04619](https://arxiv.org/abs/1708.04619), 14+6 pages, 8+3 figures; v5 fixes errors in eq 44-45; talk: http://www.perimeterinstitute.ca/videos/beyond-topological-order-fractons-and-their-field-theory
 - 2020-04-28, **K3 en route From Geometry to Conformal Field Theory**, Katrin Wendland, Paper: [https://arxiv.org/abs/1503.08426](https://arxiv.org/abs/1503.08426), 39 pages, no figures; lecture notes for the author's contribution to the 2013 Summer School "Geometric, Algebraic and Topological Methods for Quantum Field Theory" in Villa de Leyva, Colombia
 
-<p align=right>(<a href=#updated-on-20261208>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261209>back to top</a>)</p>
 

@@ -1,7 +1,17 @@
-> Automatically updated on 2026.12.08
+> Automatically updated on 2026.12.09
 
 ## TQFT, Topological order, Generalized symmetry
 
+|**2026-12-08**|**Multivector field symmetries, conserved charges, and Noether's theorem**|Manuel de León, Marco D. Maceda, Jordi Gaset, Rubén Izquierdo-López|[2612.13290](https://arxiv.org/abs/2612.13290)|null|
+|**2026-12-08**|**Two graded terminal bialgebras**|Lo{ï}c Foissy|[2612.13228](https://arxiv.org/abs/2612.13228)|null|
+|**2026-12-08**|**Modular Spread Complexity in Intrinsic Topological Order: Extinction Rules and Level-Rank Duality**|Sogen Ikegami, Yukitoshi Motome|[2612.13164](https://arxiv.org/abs/2612.13164)|null|
+|**2026-12-08**|**Full conformal field theory of two-dimensional critical loop models**|Gefei Cai, Jesper Lykke Jacobsen, Shengzhi Jin, Paul Roux, Hubert Saleur, Xin Sun, Baojun Wu, Zijie Zhuang|[2612.13145](https://arxiv.org/abs/2612.13145)|null|
+|**2026-12-08**|**Three-Dimensional Imaging Reveals Heterogeneous Topological String Networks in Dysprosium Indate**|David Serban, Mansoor Nellikkal, Katharina Wolk, Jan Schultheiß, Dennis Meier, Aly Abdeldaim, Alessandro Bombardi, Marcus C. Newton|[2612.13122](https://arxiv.org/abs/2612.13122)|null|
+|**2026-12-08**|**Bijectivity of the antipode and Gorenstein properties of noetherian braided Hopf algebras**|Kuok Fai Chao, Xinan Dai, Feng Xu|[2612.12991](https://arxiv.org/abs/2612.12991)|null|
+|**2026-12-08**|**Hopf Quotients of Iterated Hopf Ore Extensions and Prime-Index Towers**|Rongchuan Xiong, Naihong Hu|[2612.12988](https://arxiv.org/abs/2612.12988)|null|
+|**2026-12-08**|**Non-equilibrium dynamics in exactly solvable smooth Floquet-driven CFTs**|Akihiro Miyata, Masahiro Nozaki, Yu-Xuan Zhang|[2612.12873](https://arxiv.org/abs/2612.12873)|null|
+|**2026-12-08**|**Tensor products of maximal injective subalgebras**|Lu Cui, Minghui Ma|[2612.12866](https://arxiv.org/abs/2612.12866)|null|
+|**2026-12-08**|**Jordan Reconstruction from Lattices of Affiliated Subspaces**|Indrajit Ghosh|[2612.12485](https://arxiv.org/abs/2612.12485)|null|
 |**2026-12-07**|**Rotating conformal boundaries in gravity: locality and vanishing Weyl anomalies**|Damián A. Galante, Robert C. Myers, Bruno Sivilotti, Themistocles Zikopoulos|[2612.11659](https://arxiv.org/abs/2612.11659)|null|
 |**2026-12-07**|**Building the Maldacena-Ludwig Wall by Condensing Twist Fields**|Boris De Vos, Tokiro Numasawa, Masataka Watanabe, Atsushi Ueda|[2612.11524](https://arxiv.org/abs/2612.11524)|null|
 |**2026-12-07**|**On charged sectors and entropy in QFT**|Roberto Longo, Paolo Palumbo|[2612.11352](https://arxiv.org/abs/2612.11352)|null|
