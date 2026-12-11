@@ -2,7 +2,7 @@
 layout: default
 ---
 
-> Automatically updated on 2026.12.10
+> Automatically updated on 2026.12.11
 
 <details>
   <summary>Table of Contents</summary>
@@ -15,6 +15,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**Provably stable quantum thermal phases of matter**|Chao Yin, Yaodong Li, Vedika Khemani, Tibor Rakovszky|[2612.17294](https://arxiv.org/abs/2612.17294)|null|
+|**2026-12-10**|**Parallel escape of cultivated magic states into quantum LDPC codes**|Kun Liu, Shifan Xu, Yongshan Ding|[2612.17257](https://arxiv.org/abs/2612.17257)|null|
+|**2026-12-10**|**Robust thermal topological order in sound quantum codes**|Wojciech De Roeck, Andrew Lucas, Nathan Vandenbosch|[2612.17064](https://arxiv.org/abs/2612.17064)|null|
+|**2026-12-10**|**Ulam stability characterizes nuclearity for $C^*$ -algebras**|Jean Roydor|[2612.17058](https://arxiv.org/abs/2612.17058)|null|
+|**2026-12-10**|**Double Poisson pseudoalgebras over cocommutative Hopf algebras**|Youjun Tan, Yong Zheng|[2612.16816](https://arxiv.org/abs/2612.16816)|null|
+|**2026-12-10**|**Noncommutative maximal inequalities for modulated $(C,α)$ -ergodic averages associated with Lamperti operators**|Arup Chattopadhyay, Debabrata De, Disha Shaw|[2612.16683](https://arxiv.org/abs/2612.16683)|null|
+|**2026-12-10**|**Every finite-dimensional Lie algebra is a deformation of the abelian Lie algebra**|A. L. Agore|[2612.16475](https://arxiv.org/abs/2612.16475)|null|
+|**2026-12-10**|**Gravitational-Wave Signatures of Cosmic Strings Falling into Black Holes**|Ishan Swamy, Deobrat Singh|[2612.16390](https://arxiv.org/abs/2612.16390)|null|
+|**2026-12-10**|**Structural results for twisted $II_1$ factors of product groups**|Ionut Chifan, Nandita Vijayakumar Nair|[2612.16171](https://arxiv.org/abs/2612.16171)|null|
+|**2026-12-09**|**Multi-detector event shapes from CFT correlators**|Carlos Bercini, Vasco Gonçalves, Sebastian Harris, Ricardo Rodrigues, Eduardo Silva, João Vilas Boas|[2612.15730](https://arxiv.org/abs/2612.15730)|null|
 |**2026-12-08**|**Multivector field symmetries, conserved charges, and Noether's theorem**|Manuel de León, Marco D. Maceda, Jordi Gaset, Rubén Izquierdo-López|[2612.13290](https://arxiv.org/abs/2612.13290)|null|
 |**2026-12-08**|**Two graded terminal bialgebras**|Lo{ï}c Foissy|[2612.13228](https://arxiv.org/abs/2612.13228)|null|
 |**2026-12-08**|**Modular Spread Complexity in Intrinsic Topological Order: Extinction Rules and Level-Rank Duality**|Sogen Ikegami, Yukitoshi Motome|[2612.13164](https://arxiv.org/abs/2612.13164)|null|
@@ -3357,5 +3367,5 @@ layout: default
 |**2018-08-06**|**Quantum Field Theory of X-Cube Fracton Topological Order and Robust Degeneracy from Geometry**|Kevin Slagle, Yong Baek Kim|[1708.04619](https://arxiv.org/abs/1708.04619)|null|
 |**2020-04-28**|**K3 en route From Geometry to Conformal Field Theory**|Katrin Wendland|[1503.08426](https://arxiv.org/abs/1503.08426)|null|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
