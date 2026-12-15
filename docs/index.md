@@ -1,7 +1,17 @@
-> Automatically updated on 2026.12.14
+> Automatically updated on 2026.12.15
 
 ## TQFT, Topological order, Generalized symmetry
 
+|**2026-12-14**|**On Refined BPS Invariants of 3-Manifolds**|Du Pei|[2612.22796](https://arxiv.org/abs/2612.22796)|null|
+|**2026-12-14**|**Two-interval von Neumann mutual information in the XX chain via Pfaffian resummation**|Kenya Tasuki|[2612.22757](https://arxiv.org/abs/2612.22757)|null|
+|**2026-12-14**|**Searching for non-rational Virasoro CFTs with the modular bootstrap**|Maddalena Ferragatta, Francesco Russo, Balt C. van Rees|[2612.22731](https://arxiv.org/abs/2612.22731)|null|
+|**2026-12-14**|**From Optical Noise to Fault-Tolerant Logical Gates in Photonic Quantum Computing**|Jakub Garwoła, Xiang Zou, Yuxuan Zhang, Dvira Segal|[2612.22642](https://arxiv.org/abs/2612.22642)|null|
+|**2026-12-14**|**Spinon plasmons in quantum spin ice**|Marco Catapano, Claudio Castelnovo, Marco Polini|[2612.22635](https://arxiv.org/abs/2612.22635)|null|
+|**2026-12-14**|**Motives, L-Functions, and Rational Conformal Field Theory - I : Étale and Crystalline Realizations of Gepner Models**|Abhiram Kidambi|[2612.22569](https://arxiv.org/abs/2612.22569)|null|
+|**2026-12-14**|**Finite-dimensional pre-Nichols algebras over finite groups**|Rongchuan Xiong|[2612.22198](https://arxiv.org/abs/2612.22198)|null|
+|**2026-12-14**|**The universal cosovereign Hopf algebras of Kac type are distribution separated**|Julien Bichon|[2612.22076](https://arxiv.org/abs/2612.22076)|null|
+|**2026-12-14**|**Connes-Størmer relative entropy for pairs of subfactors**|Keshab Chandra Bakshi|[2612.22036](https://arxiv.org/abs/2612.22036)|null|
+|**2026-12-14**|**Harmonicity and the geodesic rule for topological defects**|Nikolaos Kalogeropoulos|[2612.21989](https://arxiv.org/abs/2612.21989)|null|
 |**2026-12-10**|**Provably stable quantum thermal phases of matter**|Chao Yin, Yaodong Li, Vedika Khemani, Tibor Rakovszky|[2612.17294](https://arxiv.org/abs/2612.17294)|null|
 |**2026-12-10**|**Parallel escape of cultivated magic states into quantum LDPC codes**|Kun Liu, Shifan Xu, Yongshan Ding|[2612.17257](https://arxiv.org/abs/2612.17257)|null|
 |**2026-12-10**|**Robust thermal topological order in sound quantum codes**|Wojciech De Roeck, Andrew Lucas, Nathan Vandenbosch|[2612.17064](https://arxiv.org/abs/2612.17064)|null|

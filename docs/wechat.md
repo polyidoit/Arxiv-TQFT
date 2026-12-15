@@ -1,4 +1,4 @@
-> Automatically updated on 2026.12.14
+> Automatically updated on 2026.12.15
 
 <details>
   <summary>Table of Contents</summary>
@@ -9,6 +9,16 @@
 
 ## TQFT, Topological order, Generalized symmetry
 
+- 2026-12-14, **On Refined BPS Invariants of 3-Manifolds**, Du Pei, Paper: [https://arxiv.org/abs/2612.22796](https://arxiv.org/abs/2612.22796), 76 pages
+- 2026-12-14, **Two-interval von Neumann mutual information in the XX chain via Pfaffian resummation**, Kenya Tasuki, Paper: [https://arxiv.org/abs/2612.22757](https://arxiv.org/abs/2612.22757), 13(+8) pages, 1 figure
+- 2026-12-14, **Searching for non-rational Virasoro CFTs with the modular bootstrap**, Maddalena Ferragatta, Francesco Russo, Balt C. van Rees, Paper: [https://arxiv.org/abs/2612.22731](https://arxiv.org/abs/2612.22731), 52 pages, 20 figures
+- 2026-12-14, **From Optical Noise to Fault-Tolerant Logical Gates in Photonic Quantum Computing**, Jakub Garwoła, Xiang Zou, Yuxuan Zhang, Dvira Segal, Paper: [https://arxiv.org/abs/2612.22642](https://arxiv.org/abs/2612.22642), 38 pages, 16 figures
+- 2026-12-14, **Spinon plasmons in quantum spin ice**, Marco Catapano, Claudio Castelnovo, Marco Polini, Paper: [https://arxiv.org/abs/2612.22635](https://arxiv.org/abs/2612.22635)
+- 2026-12-14, **Motives, L-Functions, and Rational Conformal Field Theory - I : Étale and Crystalline Realizations of Gepner Models**, Abhiram Kidambi, Paper: [https://arxiv.org/abs/2612.22569](https://arxiv.org/abs/2612.22569), 158 pages (87+71 pages, several tables)
+- 2026-12-14, **Finite-dimensional pre-Nichols algebras over finite groups**, Rongchuan Xiong, Paper: [https://arxiv.org/abs/2612.22198](https://arxiv.org/abs/2612.22198)
+- 2026-12-14, **The universal cosovereign Hopf algebras of Kac type are distribution separated**, Julien Bichon, Paper: [https://arxiv.org/abs/2612.22076](https://arxiv.org/abs/2612.22076)
+- 2026-12-14, **Connes-Størmer relative entropy for pairs of subfactors**, Keshab Chandra Bakshi, Paper: [https://arxiv.org/abs/2612.22036](https://arxiv.org/abs/2612.22036), Preliminary version! For comments mail to bakshi209@gmail.com
+- 2026-12-14, **Harmonicity and the geodesic rule for topological defects**, Nikolaos Kalogeropoulos, Paper: [https://arxiv.org/abs/2612.21989](https://arxiv.org/abs/2612.21989), 21 pages. No figures. Standard LaTeX
 - 2026-12-10, **Provably stable quantum thermal phases of matter**, Chao Yin, Yaodong Li, Vedika Khemani, Tibor Rakovszky, Paper: [https://arxiv.org/abs/2612.17294](https://arxiv.org/abs/2612.17294), 75 pages, 12 figures
 - 2026-12-10, **Parallel escape of cultivated magic states into quantum LDPC codes**, Kun Liu, Shifan Xu, Yongshan Ding, Paper: [https://arxiv.org/abs/2612.17257](https://arxiv.org/abs/2612.17257)
 - 2026-12-10, **Robust thermal topological order in sound quantum codes**, Wojciech De Roeck, Andrew Lucas, Nathan Vandenbosch, Paper: [https://arxiv.org/abs/2612.17064](https://arxiv.org/abs/2612.17064), 58 pages, 8 figures
@@ -2568,5 +2578,5 @@
 - 2018-08-06, **Quantum Field Theory of X-Cube Fracton Topological Order and Robust Degeneracy from Geometry**, Kevin Slagle, Yong Baek Kim, Paper: [https://arxiv.org/abs/1708.04619](https://arxiv.org/abs/1708.04619), 14+6 pages, 8+3 figures; v5 fixes errors in eq 44-45; talk: http://www.perimeterinstitute.ca/videos/beyond-topological-order-fractons-and-their-field-theory
 - 2020-04-28, **K3 en route From Geometry to Conformal Field Theory**, Katrin Wendland, Paper: [https://arxiv.org/abs/1503.08426](https://arxiv.org/abs/1503.08426), 39 pages, no figures; lecture notes for the author's contribution to the 2013 Summer School "Geometric, Algebraic and Topological Methods for Quantum Field Theory" in Villa de Leyva, Colombia
 
-<p align=right>(<a href=#updated-on-20261214>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
 
