@@ -1,7 +1,17 @@
-> Automatically updated on 2026.12.15
+> Automatically updated on 2026.12.16
 
 ## TQFT, Topological order, Generalized symmetry
 
+|**2026-12-15**|**Four-manifolds and 2d CFTs, part I: towards a functorial AGT correspondence**|Cyril Closset, Fabrizio del Monte, Lorenzo Ruggeri|[2612.25121](https://arxiv.org/abs/2612.25121)|null|
+|**2026-12-15**|**Let's Twist Again: Arbitrary Cyclic Shifts and Irrational Decay Rates**|Olalla A. Castro-Alvaredo|[2612.25085](https://arxiv.org/abs/2612.25085)|null|
+|**2026-12-15**|**Tracial almost-normality for approximately spherical commuting operators**|Alexandru Chirvasitu|[2612.25065](https://arxiv.org/abs/2612.25065)|null|
+|**2026-12-15**|**Entanglement entropies for the massless compact scalar field at finite temperature in the presence of boundaries**|Benoit Estienne, Yacine Ikhlef, Ayla Rossboth|[2612.24394](https://arxiv.org/abs/2612.24394)|null|
+|**2026-12-15**|**Scattering off Conformal Wilson Lines in Chern-Simons-Matter Theory**|Maya Assa, Amit Sever|[2612.24326](https://arxiv.org/abs/2612.24326)|null|
+|**2026-12-15**|**Observables at infinity and the asymptotic relative commutant of the quasi-local algebra**|Carmine De Rosa, Christiaan Josef Farielda van de Ven|[2612.24209](https://arxiv.org/abs/2612.24209)|null|
+|**2026-12-14**|**Vortex fractionalization in altermagnetic superconductors**|M. Franz|[2612.23445](https://arxiv.org/abs/2612.23445)|null|
+|**2026-12-14**|**Anyonic Non-Invertible Subsystem Symmetries and Their Anomalies**|Pranay Gorantla, Po-Shen Hsin|[2612.23322](https://arxiv.org/abs/2612.23322)|null|
+|**2026-12-14**|**On a Ginzburg-Landau energy with heavily penalized divergence and tangential anchoring**|Lia Bronsard, Benoît Merlet, Antonin Monteil, Marc Pegon, Dominik Stantejsky|[2612.23262](https://arxiv.org/abs/2612.23262)|null|
+|**2026-12-14**|**When Recursion is Better than Permutation: Breaking the Factorial Barrier for Directed Feedback Vertex Set**|Daniel Lokshtanov, M. S. Ramanujan, Saket Saurabh|[2612.23251](https://arxiv.org/abs/2612.23251)|null|
 |**2026-12-14**|**On Refined BPS Invariants of 3-Manifolds**|Du Pei|[2612.22796](https://arxiv.org/abs/2612.22796)|null|
 |**2026-12-14**|**Two-interval von Neumann mutual information in the XX chain via Pfaffian resummation**|Kenya Tasuki|[2612.22757](https://arxiv.org/abs/2612.22757)|null|
 |**2026-12-14**|**Searching for non-rational Virasoro CFTs with the modular bootstrap**|Maddalena Ferragatta, Francesco Russo, Balt C. van Rees|[2612.22731](https://arxiv.org/abs/2612.22731)|null|

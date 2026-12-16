@@ -1,4 +1,4 @@
-> Automatically updated on 2026.12.15
+> Automatically updated on 2026.12.16
 
 <details>
   <summary>Table of Contents</summary>
@@ -9,6 +9,16 @@
 
 ## TQFT, Topological order, Generalized symmetry
 
+- 2026-12-15, **Four-manifolds and 2d CFTs, part I: towards a functorial AGT correspondence**, Cyril Closset, Fabrizio del Monte, Lorenzo Ruggeri, Paper: [https://arxiv.org/abs/2612.25121](https://arxiv.org/abs/2612.25121), 133 pages + appendices. Python code and Mathematica clone appended
+- 2026-12-15, **Let's Twist Again: Arbitrary Cyclic Shifts and Irrational Decay Rates**, Olalla A. Castro-Alvaredo, Paper: [https://arxiv.org/abs/2612.25085](https://arxiv.org/abs/2612.25085), 15 pages
+- 2026-12-15, **Tracial almost-normality for approximately spherical commuting operators**, Alexandru Chirvasitu, Paper: [https://arxiv.org/abs/2612.25065](https://arxiv.org/abs/2612.25065), 6 pages + references
+- 2026-12-15, **Entanglement entropies for the massless compact scalar field at finite temperature in the presence of boundaries**, Benoit Estienne, Yacine Ikhlef, Ayla Rossboth, Paper: [https://arxiv.org/abs/2612.24394](https://arxiv.org/abs/2612.24394)
+- 2026-12-15, **Scattering off Conformal Wilson Lines in Chern-Simons-Matter Theory**, Maya Assa, Amit Sever, Paper: [https://arxiv.org/abs/2612.24326](https://arxiv.org/abs/2612.24326), 22 pages
+- 2026-12-15, **Observables at infinity and the asymptotic relative commutant of the quasi-local algebra**, Carmine De Rosa, Christiaan Josef Farielda van de Ven, Paper: [https://arxiv.org/abs/2612.24209](https://arxiv.org/abs/2612.24209), 35 pages
+- 2026-12-14, **Vortex fractionalization in altermagnetic superconductors**, M. Franz, Paper: [https://arxiv.org/abs/2612.23445](https://arxiv.org/abs/2612.23445), 14 pages main text + appendices, 11 figures
+- 2026-12-14, **Anyonic Non-Invertible Subsystem Symmetries and Their Anomalies**, Pranay Gorantla, Po-Shen Hsin, Paper: [https://arxiv.org/abs/2612.23322](https://arxiv.org/abs/2612.23322), 54+1 pages, 17 figures, 7 tables
+- 2026-12-14, **On a Ginzburg-Landau energy with heavily penalized divergence and tangential anchoring**, Lia Bronsard, Benoît Merlet, Antonin Monteil, Marc Pegon, Dominik Stantejsky, Paper: [https://arxiv.org/abs/2612.23262](https://arxiv.org/abs/2612.23262), 65 pages, 2 figures
+- 2026-12-14, **When Recursion is Better than Permutation: Breaking the Factorial Barrier for Directed Feedback Vertex Set**, Daniel Lokshtanov, M. S. Ramanujan, Saket Saurabh, Paper: [https://arxiv.org/abs/2612.23251](https://arxiv.org/abs/2612.23251)
 - 2026-12-14, **On Refined BPS Invariants of 3-Manifolds**, Du Pei, Paper: [https://arxiv.org/abs/2612.22796](https://arxiv.org/abs/2612.22796), 76 pages
 - 2026-12-14, **Two-interval von Neumann mutual information in the XX chain via Pfaffian resummation**, Kenya Tasuki, Paper: [https://arxiv.org/abs/2612.22757](https://arxiv.org/abs/2612.22757), 13(+8) pages, 1 figure
 - 2026-12-14, **Searching for non-rational Virasoro CFTs with the modular bootstrap**, Maddalena Ferragatta, Francesco Russo, Balt C. van Rees, Paper: [https://arxiv.org/abs/2612.22731](https://arxiv.org/abs/2612.22731), 52 pages, 20 figures
@@ -2578,5 +2588,5 @@
 - 2018-08-06, **Quantum Field Theory of X-Cube Fracton Topological Order and Robust Degeneracy from Geometry**, Kevin Slagle, Yong Baek Kim, Paper: [https://arxiv.org/abs/1708.04619](https://arxiv.org/abs/1708.04619), 14+6 pages, 8+3 figures; v5 fixes errors in eq 44-45; talk: http://www.perimeterinstitute.ca/videos/beyond-topological-order-fractons-and-their-field-theory
 - 2020-04-28, **K3 en route From Geometry to Conformal Field Theory**, Katrin Wendland, Paper: [https://arxiv.org/abs/1503.08426](https://arxiv.org/abs/1503.08426), 39 pages, no figures; lecture notes for the author's contribution to the 2013 Summer School "Geometric, Algebraic and Topological Methods for Quantum Field Theory" in Villa de Leyva, Colombia
 
-<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
 
