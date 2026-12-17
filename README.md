@@ -15,6 +15,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**Electromagnetism with timelike boundaries: edge modes and gluing via differential cohomology**|Daan W. Janssen, Filippo Nava, Kasia Rejzner|[2612.27069](https://arxiv.org/abs/2612.27069)|null|
+|**2026-12-16**|**Maulik--Okounkov $R$ -Matrices from M5-M5 Scattering**|Jiakang Bao, Dongao Zhou|[2612.27018](https://arxiv.org/abs/2612.27018)|null|
+|**2026-12-16**|**Gutzwiller Projected Fermionic Neural Quantum States for Quantum Spin Liquid candidates**|Fabian Döschl, Francesco Conoscenti, Hannah Lange, Juan Carrasquilla, Ashvin Vishwanath, Clemens Kuhlenkamp, Annabelle Bohrdt|[2612.26948](https://arxiv.org/abs/2612.26948)|null|
+|**2026-12-16**|**A Geometric Approach to Spatially Coupled Quantum Low-Density Parity-Check Codes**|Tefjol Pllaha, Diego Romero|[2612.26713](https://arxiv.org/abs/2612.26713)|null|
+|**2026-12-16**|**Polynomial Carleson operators on quantum Euclidean spaces**|Changbao Pang, Maofa Wang, Yanjiao Wang, Bang Xu|[2612.26049](https://arxiv.org/abs/2612.26049)|null|
+|**2026-12-16**|**Sharp bases for tensor identities of two-dimensional Hopf algebras**|Aifa Wang, Lili Wang|[2612.26030](https://arxiv.org/abs/2612.26030)|null|
+|**2026-12-16**|**Subdiagonal algebras and finite nests**|Guoxing Ji|[2612.26009](https://arxiv.org/abs/2612.26009)|null|
+|**2026-12-16**|**Quantum Symmetries Associated to Two Intermediate Subfactors**|Dietmar Bisch, Junhwi Lim|[2612.25998](https://arxiv.org/abs/2612.25998)|null|
+|**2026-12-15**|**Structural results for von Neumann algebras arising from some classes of acylindrically hyperbolic groups**|Ionut Chifan|[2612.25591](https://arxiv.org/abs/2612.25591)|null|
+|**2026-12-15**|**A growth number controls topological defect states in dense assemblies of semiflexible polymers**|Deb Sankar Banerjee, Xinzhi Li, Shiladitya Banerjee|[2612.25588](https://arxiv.org/abs/2612.25588)|null|
 |**2026-12-15**|**Four-manifolds and 2d CFTs, part I: towards a functorial AGT correspondence**|Cyril Closset, Fabrizio del Monte, Lorenzo Ruggeri|[2612.25121](https://arxiv.org/abs/2612.25121)|null|
 |**2026-12-15**|**Let's Twist Again: Arbitrary Cyclic Shifts and Irrational Decay Rates**|Olalla A. Castro-Alvaredo|[2612.25085](https://arxiv.org/abs/2612.25085)|null|
 |**2026-12-15**|**Tracial almost-normality for approximately spherical commuting operators**|Alexandru Chirvasitu|[2612.25065](https://arxiv.org/abs/2612.25065)|null|
