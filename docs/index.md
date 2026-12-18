@@ -1,7 +1,17 @@
-> Automatically updated on 2026.12.17
+> Automatically updated on 2026.12.18
 
 ## TQFT, Topological order, Generalized symmetry
 
+|**2026-12-17**|**Algebraic structures from lattice surgery on Hopf-algebra surface codes**|Da-Chuan Lu|[2612.29440](https://arxiv.org/abs/2612.29440)|null|
+|**2026-12-17**|**Structure Constant Deformation in Symmetric Product Orbifold Conformal Field Theories**|Giorgio Belleri, Benjamin A. Burrington, Ida G. Zadeh|[2612.29427](https://arxiv.org/abs/2612.29427)|null|
+|**2026-12-17**|**Continuous non-invertible symmetries in the Potts model**|Arkya Chatterjee, Nathanan Tantivasadakarn|[2612.29417](https://arxiv.org/abs/2612.29417)|null|
+|**2026-12-17**|**Classification of quantum codes from symmetry and duality**|Alexander Essery, Nikolas P. Breuckmann|[2612.29331](https://arxiv.org/abs/2612.29331)|null|
+|**2026-12-17**|**Von Neumann algebras of limit groups and free complementation**|Łukasz Grabowski, Melchior Wirth|[2612.29318](https://arxiv.org/abs/2612.29318)|null|
+|**2026-12-17**|**Structure constants in conformal field theories from entanglement bootstrap**|Joydeep Naskar|[2612.29315](https://arxiv.org/abs/2612.29315)|null|
+|**2026-12-17**|**Chern--Simons origin of Sen's action and its non-Abelian generalisation**|Klaus Bering, Subhroneel Chakrabarti, Ondřej Hulík|[2612.29136](https://arxiv.org/abs/2612.29136)|null|
+|**2026-12-17**|**CSS Floquet Codes in a Spin-Photon Hybrid Architecture**|Théo Dessertaine, Pierre Colonna d'Istria, Samuel T. Mister, Boris Bourdoncle|[2612.29040](https://arxiv.org/abs/2612.29040)|null|
+|**2026-12-17**|**Fractional Exclusion Statistics in Quantum Holonomy**|Zi-Yang Liu, Xi-Wen Guan|[2612.28665](https://arxiv.org/abs/2612.28665)|null|
+|**2026-12-17**|**Uniform Roe and quasi-local algebras beyond the metrizable setting**|Bruno M. Braga, Alcides Buss, Luiz Felipe Garcia, Tomás Pacheco, Alessandro Vignati|[2612.28603](https://arxiv.org/abs/2612.28603)|null|
 |**2026-12-16**|**Electromagnetism with timelike boundaries: edge modes and gluing via differential cohomology**|Daan W. Janssen, Filippo Nava, Kasia Rejzner|[2612.27069](https://arxiv.org/abs/2612.27069)|null|
 |**2026-12-16**|**Maulik--Okounkov $R$ -Matrices from M5-M5 Scattering**|Jiakang Bao, Dongao Zhou|[2612.27018](https://arxiv.org/abs/2612.27018)|null|
 |**2026-12-16**|**Gutzwiller Projected Fermionic Neural Quantum States for Quantum Spin Liquid candidates**|Fabian Döschl, Francesco Conoscenti, Hannah Lange, Juan Carrasquilla, Ashvin Vishwanath, Clemens Kuhlenkamp, Annabelle Bohrdt|[2612.26948](https://arxiv.org/abs/2612.26948)|null|
