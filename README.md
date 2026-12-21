@@ -15,6 +15,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-18**|**The generalized Landau paradigm for quasi-local algebras**|Corey Jones|[2612.31353](https://arxiv.org/abs/2612.31353)|null|
+|**2026-12-18**|**Confounding bias of a statistical functional**|Olivier Côté, Arthur Charpentier, Marie-Pier Côté, Marouane Il Idrissi|[2612.31294](https://arxiv.org/abs/2612.31294)|null|
+|**2026-12-18**|**Higher-form dualities for 2+1-dimensional stochastic fluids**|Avik Banerjee, Emanuele Falchi, Francisco Peña-Benítez, Piotr Surówka|[2612.31217](https://arxiv.org/abs/2612.31217)|null|
+|**2026-12-18**|**Integrable structures from holomorphic Chern-Simons**|Dimitrios Chatzis, Ryan A. Cullinan, Jake Stedman, Daniel C. Thompson|[2612.31189](https://arxiv.org/abs/2612.31189)|null|
+|**2026-12-18**|**Measurement order and the minimum number of syndrome extraction rounds**|Qiwei Zhang, Weijian Liu|[2612.31101](https://arxiv.org/abs/2612.31101)|null|
+|**2026-12-18**|**Preferred axion window in asymptotically safe quantum gravity**|Kristjan Müürsepp, Daniele Rizzo|[2612.31072](https://arxiv.org/abs/2612.31072)|null|
+|**2026-12-18**|**Approximate unitary equivalence of normal states**|Roberto Longo, Lauritz van Luijk, Alexander Stottmeister, Henrik Wilming|[2612.30990](https://arxiv.org/abs/2612.30990)|null|
+|**2026-12-18**|**This Week's Finds in Mathematical Physics (151-200)**|John C. Baez|[2612.30424](https://arxiv.org/abs/2612.30424)|null|
+|**2026-12-18**|**On the Cohomology Theory of Poisson Pseudoalgebras and Its Applications**|Sania Asif, Zhixiang Wu, Tabinda Rasheed|[2612.30097](https://arxiv.org/abs/2612.30097)|null|
+|**2026-12-18**|**Hopf Algebra Structures on Localizations of Bialgebras by Manin's Method**|Yujie Gao, Shilin Yang|[2612.30084](https://arxiv.org/abs/2612.30084)|null|
 |**2026-12-17**|**Algebraic structures from lattice surgery on Hopf-algebra surface codes**|Da-Chuan Lu|[2612.29440](https://arxiv.org/abs/2612.29440)|null|
 |**2026-12-17**|**Structure Constant Deformation in Symmetric Product Orbifold Conformal Field Theories**|Giorgio Belleri, Benjamin A. Burrington, Ida G. Zadeh|[2612.29427](https://arxiv.org/abs/2612.29427)|null|
 |**2026-12-17**|**Continuous non-invertible symmetries in the Potts model**|Arkya Chatterjee, Nathanan Tantivasadakarn|[2612.29417](https://arxiv.org/abs/2612.29417)|null|

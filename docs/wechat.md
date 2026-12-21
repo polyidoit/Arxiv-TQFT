@@ -9,6 +9,16 @@
 
 ## TQFT, Topological order, Generalized symmetry
 
+- 2026-12-18, **The generalized Landau paradigm for quasi-local algebras**, Corey Jones, Paper: [https://arxiv.org/abs/2612.31353](https://arxiv.org/abs/2612.31353)
+- 2026-12-18, **Confounding bias of a statistical functional**, Olivier Côté, Arthur Charpentier, Marie-Pier Côté, Marouane Il Idrissi, Paper: [https://arxiv.org/abs/2612.31294](https://arxiv.org/abs/2612.31294)
+- 2026-12-18, **Higher-form dualities for 2+1-dimensional stochastic fluids**, Avik Banerjee, Emanuele Falchi, Francisco Peña-Benítez, Piotr Surówka, Paper: [https://arxiv.org/abs/2612.31217](https://arxiv.org/abs/2612.31217), 35 pages, 1 table
+- 2026-12-18, **Integrable structures from holomorphic Chern-Simons**, Dimitrios Chatzis, Ryan A. Cullinan, Jake Stedman, Daniel C. Thompson, Paper: [https://arxiv.org/abs/2612.31189](https://arxiv.org/abs/2612.31189), 76 pages
+- 2026-12-18, **Measurement order and the minimum number of syndrome extraction rounds**, Qiwei Zhang, Weijian Liu, Paper: [https://arxiv.org/abs/2612.31101](https://arxiv.org/abs/2612.31101), 35 pages, 2 figures, 3 tables
+- 2026-12-18, **Preferred axion window in asymptotically safe quantum gravity**, Kristjan Müürsepp, Daniele Rizzo, Paper: [https://arxiv.org/abs/2612.31072](https://arxiv.org/abs/2612.31072), 24 pages, 3 figures, 4 tables
+- 2026-12-18, **Approximate unitary equivalence of normal states**, Roberto Longo, Lauritz van Luijk, Alexander Stottmeister, Henrik Wilming, Paper: [https://arxiv.org/abs/2612.30990](https://arxiv.org/abs/2612.30990)
+- 2026-12-18, **This Week's Finds in Mathematical Physics (151-200)**, John C. Baez, Paper: [https://arxiv.org/abs/2612.30424](https://arxiv.org/abs/2612.30424), 440 pages in LaTeX
+- 2026-12-18, **On the Cohomology Theory of Poisson Pseudoalgebras and Its Applications**, Sania Asif, Zhixiang Wu, Tabinda Rasheed, Paper: [https://arxiv.org/abs/2612.30097](https://arxiv.org/abs/2612.30097)
+- 2026-12-18, **Hopf Algebra Structures on Localizations of Bialgebras by Manin's Method**, Yujie Gao, Shilin Yang, Paper: [https://arxiv.org/abs/2612.30084](https://arxiv.org/abs/2612.30084), 30 pages
 - 2026-12-17, **Algebraic structures from lattice surgery on Hopf-algebra surface codes**, Da-Chuan Lu, Paper: [https://arxiv.org/abs/2612.29440](https://arxiv.org/abs/2612.29440), 19+16 pages with appendices, 5 figures. Comments are welcome
 - 2026-12-17, **Structure Constant Deformation in Symmetric Product Orbifold Conformal Field Theories**, Giorgio Belleri, Benjamin A. Burrington, Ida G. Zadeh, Paper: [https://arxiv.org/abs/2612.29427](https://arxiv.org/abs/2612.29427), 58pp. + appendices, 10 figures
 - 2026-12-17, **Continuous non-invertible symmetries in the Potts model**, Arkya Chatterjee, Nathanan Tantivasadakarn, Paper: [https://arxiv.org/abs/2612.29417](https://arxiv.org/abs/2612.29417), 5+13 pages
