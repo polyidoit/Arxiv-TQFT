@@ -15,6 +15,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-22**|**Nonlocal integrable equations from four-dimensional Chern-Simons theory**|Ilmar Gahramanov, Ali Pazarci|[2612.37728](https://arxiv.org/abs/2612.37728)|null|
+|**2026-12-22**|**Arrow groupoid-graded Hopf algebras and the hidden symmetries of quiver gauge theories**|Raschid Abedin, Elli Pomoni, Ana L. Retore, Paul Ryan|[2612.37571](https://arxiv.org/abs/2612.37571)|null|
+|**2026-12-22**|**Geometric folding, a finite renormalization scheme, and six-loop critical exponents of the three-dimensional Ising model**|R. Ferreira, P. R. S. Carvalho|[2612.37261](https://arxiv.org/abs/2612.37261)|null|
+|**2026-12-22**|**The sparsest squid: an extremal principle that selects the Ising model in two and three dimensions**|Nikos Irges|[2612.37258](https://arxiv.org/abs/2612.37258)|null|
+|**2026-12-22**|**Differential K-Theory and SymTFTs in Type IIB Orbifolds**|Saghar S. Hosseini, Hao Y. Zhang|[2612.37221](https://arxiv.org/abs/2612.37221)|null|
+|**2026-12-22**|**A Tale of Multiple Observers: Quantum Reference Frames in Gauge Systems and Gravity**|Julian De Vuyst|[2612.37167](https://arxiv.org/abs/2612.37167)|null|
+|**2026-12-22**|**Active dynamics of three-dimensional polar topological defects**|Guillaume Salbreux, Jean-Francois Joanny|[2612.36584](https://arxiv.org/abs/2612.36584)|null|
+|**2026-12-22**|**Emergent $\mathbb{Z}_2$ Gauge Structure in Disordered Electron Ladders and Graphene Nanoribbons**|S. -R. Eric Yang, Hyun Cheol Lee, Hoang-Anh Le|[2612.36168](https://arxiv.org/abs/2612.36168)|null|
+|**2026-12-21**|**Semi-Doubly Stochastic Operators and Majorization on the Preduals of Von Neumann Algebras**|Seyed Mahmoud Manjegani, Mehdi Nemati, Sima Soltani Renani|[2612.35980](https://arxiv.org/abs/2612.35980)|null|
+|**2026-12-21**|**Vortex functional renormalization group for two-dimensional quantum gases**|Xin Chen|[2612.35869](https://arxiv.org/abs/2612.35869)|null|
 |**2026-12-18**|**The generalized Landau paradigm for quasi-local algebras**|Corey Jones|[2612.31353](https://arxiv.org/abs/2612.31353)|null|
 |**2026-12-18**|**Confounding bias of a statistical functional**|Olivier Côté, Arthur Charpentier, Marie-Pier Côté, Marouane Il Idrissi|[2612.31294](https://arxiv.org/abs/2612.31294)|null|
 |**2026-12-18**|**Higher-form dualities for 2+1-dimensional stochastic fluids**|Avik Banerjee, Emanuele Falchi, Francisco Peña-Benítez, Piotr Surówka|[2612.31217](https://arxiv.org/abs/2612.31217)|null|

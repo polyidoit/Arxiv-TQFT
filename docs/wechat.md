@@ -9,6 +9,16 @@
 
 ## TQFT, Topological order, Generalized symmetry
 
+- 2026-12-22, **Nonlocal integrable equations from four-dimensional Chern-Simons theory**, Ilmar Gahramanov, Ali Pazarci, Paper: [https://arxiv.org/abs/2612.37728](https://arxiv.org/abs/2612.37728), 15 pages
+- 2026-12-22, **Arrow groupoid-graded Hopf algebras and the hidden symmetries of quiver gauge theories**, Raschid Abedin, Elli Pomoni, Ana L. Retore, Paul Ryan, Paper: [https://arxiv.org/abs/2612.37571](https://arxiv.org/abs/2612.37571)
+- 2026-12-22, **Geometric folding, a finite renormalization scheme, and six-loop critical exponents of the three-dimensional Ising model**, R. Ferreira, P. R. S. Carvalho, Paper: [https://arxiv.org/abs/2612.37261](https://arxiv.org/abs/2612.37261), 29 pages, 10 figures, 6 tables. Computational codes and reproducibility materials included as ancillary files
+- 2026-12-22, **The sparsest squid: an extremal principle that selects the Ising model in two and three dimensions**, Nikos Irges, Paper: [https://arxiv.org/abs/2612.37258](https://arxiv.org/abs/2612.37258), 15 pages, 4 figures
+- 2026-12-22, **Differential K-Theory and SymTFTs in Type IIB Orbifolds**, Saghar S. Hosseini, Hao Y. Zhang, Paper: [https://arxiv.org/abs/2612.37221](https://arxiv.org/abs/2612.37221), 36 pages + appendices, 3 figures
+- 2026-12-22, **A Tale of Multiple Observers: Quantum Reference Frames in Gauge Systems and Gravity**, Julian De Vuyst, Paper: [https://arxiv.org/abs/2612.37167](https://arxiv.org/abs/2612.37167), PhD thesis, 302 pages + appendices
+- 2026-12-22, **Active dynamics of three-dimensional polar topological defects**, Guillaume Salbreux, Jean-Francois Joanny, Paper: [https://arxiv.org/abs/2612.36584](https://arxiv.org/abs/2612.36584)
+- 2026-12-22, **Emergent $\mathbb{Z}_2$ Gauge Structure in Disordered Electron Ladders and Graphene Nanoribbons**, S. -R. Eric Yang, Hyun Cheol Lee, Hoang-Anh Le, Paper: [https://arxiv.org/abs/2612.36168](https://arxiv.org/abs/2612.36168), 17 pages, 5 figures
+- 2026-12-21, **Semi-Doubly Stochastic Operators and Majorization on the Preduals of Von Neumann Algebras**, Seyed Mahmoud Manjegani, Mehdi Nemati, Sima Soltani Renani, Paper: [https://arxiv.org/abs/2612.35980](https://arxiv.org/abs/2612.35980), No comments
+- 2026-12-21, **Vortex functional renormalization group for two-dimensional quantum gases**, Xin Chen, Paper: [https://arxiv.org/abs/2612.35869](https://arxiv.org/abs/2612.35869)
 - 2026-12-18, **The generalized Landau paradigm for quasi-local algebras**, Corey Jones, Paper: [https://arxiv.org/abs/2612.31353](https://arxiv.org/abs/2612.31353)
 - 2026-12-18, **Confounding bias of a statistical functional**, Olivier Côté, Arthur Charpentier, Marie-Pier Côté, Marouane Il Idrissi, Paper: [https://arxiv.org/abs/2612.31294](https://arxiv.org/abs/2612.31294)
 - 2026-12-18, **Higher-form dualities for 2+1-dimensional stochastic fluids**, Avik Banerjee, Emanuele Falchi, Francisco Peña-Benítez, Piotr Surówka, Paper: [https://arxiv.org/abs/2612.31217](https://arxiv.org/abs/2612.31217), 35 pages, 1 table
