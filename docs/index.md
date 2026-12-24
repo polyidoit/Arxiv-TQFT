@@ -2,6 +2,16 @@
 
 ## TQFT, Topological order, Generalized symmetry
 
+|**2026-12-23**|**The complete type decomposition of graph product von Neumann algebras**|Ian Charlesworth, David Jekel, Brent Nelson|[2612.39712](https://arxiv.org/abs/2612.39712)|null|
+|**2026-12-23**|**Double spheres, measures of eccentricity, partial isometries and tripotents**|Antonio M. Peralta, Pedro Saavedra|[2612.39683](https://arxiv.org/abs/2612.39683)|null|
+|**2026-12-23**|**Addressable T Gates on Good Quantum LDPC Codes via p-adic Chern--Simons Theory**|Yiming Li, Zimu Li, Zhengyi Han, Han Zheng, Zi-Wen Liu|[2612.39619](https://arxiv.org/abs/2612.39619)|null|
+|**2026-12-23**|**Euclidean tensor geometry bounds fidelity of post-selected circuits**|Xiang Rao|[2612.39574](https://arxiv.org/abs/2612.39574)|null|
+|**2026-12-23**|**Subsystem $\mathbb{Z}_N$ boson--parafermion duality, Arf-type phases, and non-invertible Kramers--Wannier defects in $(2+1)$ d**|Jing-Hao Jin, Jin Chen, Qiang Jia|[2612.39546](https://arxiv.org/abs/2612.39546)|null|
+|**2026-12-23**|**A generalization of Kadison's anti-lattice theorem**|Mark Roelands, Samuel Tiersma|[2612.39429](https://arxiv.org/abs/2612.39429)|null|
+|**2026-12-23**|**Topological Phase Slips Destroy Long-Range Order in a XY Model with Phase-Conserved Noise**|Zhu-Qin Li, Yu-Qiang Ma, Qun-Li Lei|[2612.39385](https://arxiv.org/abs/2612.39385)|null|
+|**2026-12-23**|**Branching number, cycle types, and the large $n$ limit of conjugacy class sum products**|Garreth Kemp|[2612.39288](https://arxiv.org/abs/2612.39288)|null|
+|**2026-12-23**|**Type II on $\mathbb{C}^4/Γ$ : K-theory, Symmetries, and Strings**|Mirjam Cvetič, Max Hübner, Jiahua Tian, Yi-Nan Wang, Hao N. Zhang|[2612.39228](https://arxiv.org/abs/2612.39228)|null|
+|**2026-12-23**|**Luttinger's theorem and bipolaron phase separation in the adiabatic Holstein model**|Matheus de Sousa|[2612.39216](https://arxiv.org/abs/2612.39216)|null|
 |**2026-12-22**|**Nonlocal integrable equations from four-dimensional Chern-Simons theory**|Ilmar Gahramanov, Ali Pazarci|[2612.37728](https://arxiv.org/abs/2612.37728)|null|
 |**2026-12-22**|**Arrow groupoid-graded Hopf algebras and the hidden symmetries of quiver gauge theories**|Raschid Abedin, Elli Pomoni, Ana L. Retore, Paul Ryan|[2612.37571](https://arxiv.org/abs/2612.37571)|null|
 |**2026-12-22**|**Geometric folding, a finite renormalization scheme, and six-loop critical exponents of the three-dimensional Ising model**|R. Ferreira, P. R. S. Carvalho|[2612.37261](https://arxiv.org/abs/2612.37261)|null|
