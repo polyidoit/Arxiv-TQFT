@@ -9,6 +9,16 @@
 
 ## TQFT, Topological order, Generalized symmetry
 
+- 2026-12-24, **Spherical reduction of five-dimensional torsionless Chern-Simons gravity: eternal and evaporating BTZ black holes**, Stefan Đorđ ević, Paper: [https://arxiv.org/abs/2612.41452](https://arxiv.org/abs/2612.41452), 24 pages, 4 figures
+- 2026-12-24, **New irrational 2d CFTs from boundary bootstrap**, Dalimil Mazáč, Zechuan Zheng, Paper: [https://arxiv.org/abs/2612.41365](https://arxiv.org/abs/2612.41365), 8 pages, 3 figures, 4 tables
+- 2026-12-24, **Conformal bootstrap for Conformal Loop Ensembles**, Gefei Cai, Shengzhi Jin, Xin Sun, Baojun Wu, Zijie Zhuang, Paper: [https://arxiv.org/abs/2612.41188](https://arxiv.org/abs/2612.41188), 52 pages; preliminary version
+- 2026-12-24, **Elliptic dynamical $r$ -matrices and Maillet brackets from four-dimensional Chern--Simons theory**, Shintarou Yanagida, Paper: [https://arxiv.org/abs/2612.41173](https://arxiv.org/abs/2612.41173), 45 pages
+- 2026-12-24, **A cyclic trace formula and the classification of Hopf algebras of prime dimension**, Xiangqian Guo, Yunnan Li, Weizhao Lu, Paper: [https://arxiv.org/abs/2612.40999](https://arxiv.org/abs/2612.40999), 12 pages
+- 2026-12-24, **Four-Dimensional $\mathcal{N}=2$ Gauge Theories and the Cotangent Yangian**, Masahito Yamazaki, Dongao Zhou, Paper: [https://arxiv.org/abs/2612.40936](https://arxiv.org/abs/2612.40936), 50 pages, 7 figures
+- 2026-12-24, **One Quantum Circuit, Two Hamiltonians: When Discretization Creates Integrability**, Pratik Patnaik, Logan E. Hillberry, Tomaž Prosen, Lincoln D. Carr, Paper: [https://arxiv.org/abs/2612.40866](https://arxiv.org/abs/2612.40866), Abstract abridged due to arXiv's 1,920-character limit; full abstract in PDF
+- 2026-12-24, **Integrability breaking in quantum circuits: a quantum cellular automata testbed**, Pratik Patnaik, Logan E. Hillberry, Tomaž Prosen, Lincoln D. Carr, Paper: [https://arxiv.org/abs/2612.40850](https://arxiv.org/abs/2612.40850)
+- 2026-12-24, **Thermal one point function, Lorentzian inversion formula and Interacting $O(N)$ -CFT at finite temperature in the presence of a boundary**, Manirujjaman Chowdhury, Rajesh Kumar Gupta, Paper: [https://arxiv.org/abs/2612.40847](https://arxiv.org/abs/2612.40847), 28 pages, 4 figures
+- 2026-12-24, **Hydrodynamics of a charged phantom AdS5 brane: transport coefficients and thermodynamic instability**, Yaroslav V. Sidorov, A. Sh. Tursumbekov, S. E. Kemelzhanova, D. M. Zazulin, Paper: [https://arxiv.org/abs/2612.40756](https://arxiv.org/abs/2612.40756), 28 pages, 3 figures
 - 2026-12-23, **The complete type decomposition of graph product von Neumann algebras**, Ian Charlesworth, David Jekel, Brent Nelson, Paper: [https://arxiv.org/abs/2612.39712](https://arxiv.org/abs/2612.39712), 25 pages, written without the use of LLMs
 - 2026-12-23, **Double spheres, measures of eccentricity, partial isometries and tripotents**, Antonio M. Peralta, Pedro Saavedra, Paper: [https://arxiv.org/abs/2612.39683](https://arxiv.org/abs/2612.39683), 65 pages
 - 2026-12-23, **Addressable T Gates on Good Quantum LDPC Codes via p-adic Chern--Simons Theory**, Yiming Li, Zimu Li, Zhengyi Han, Han Zheng, Zi-Wen Liu, Paper: [https://arxiv.org/abs/2612.39619](https://arxiv.org/abs/2612.39619)

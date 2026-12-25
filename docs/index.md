@@ -2,6 +2,16 @@
 
 ## TQFT, Topological order, Generalized symmetry
 
+|**2026-12-24**|**Spherical reduction of five-dimensional torsionless Chern-Simons gravity: eternal and evaporating BTZ black holes**|Stefan Đorđ ević|[2612.41452](https://arxiv.org/abs/2612.41452)|null|
+|**2026-12-24**|**New irrational 2d CFTs from boundary bootstrap**|Dalimil Mazáč, Zechuan Zheng|[2612.41365](https://arxiv.org/abs/2612.41365)|null|
+|**2026-12-24**|**Conformal bootstrap for Conformal Loop Ensembles**|Gefei Cai, Shengzhi Jin, Xin Sun, Baojun Wu, Zijie Zhuang|[2612.41188](https://arxiv.org/abs/2612.41188)|null|
+|**2026-12-24**|**Elliptic dynamical $r$ -matrices and Maillet brackets from four-dimensional Chern--Simons theory**|Shintarou Yanagida|[2612.41173](https://arxiv.org/abs/2612.41173)|null|
+|**2026-12-24**|**A cyclic trace formula and the classification of Hopf algebras of prime dimension**|Xiangqian Guo, Yunnan Li, Weizhao Lu|[2612.40999](https://arxiv.org/abs/2612.40999)|null|
+|**2026-12-24**|**Four-Dimensional $\mathcal{N}=2$ Gauge Theories and the Cotangent Yangian**|Masahito Yamazaki, Dongao Zhou|[2612.40936](https://arxiv.org/abs/2612.40936)|null|
+|**2026-12-24**|**One Quantum Circuit, Two Hamiltonians: When Discretization Creates Integrability**|Pratik Patnaik, Logan E. Hillberry, Tomaž Prosen, Lincoln D. Carr|[2612.40866](https://arxiv.org/abs/2612.40866)|null|
+|**2026-12-24**|**Integrability breaking in quantum circuits: a quantum cellular automata testbed**|Pratik Patnaik, Logan E. Hillberry, Tomaž Prosen, Lincoln D. Carr|[2612.40850](https://arxiv.org/abs/2612.40850)|null|
+|**2026-12-24**|**Thermal one point function, Lorentzian inversion formula and Interacting $O(N)$ -CFT at finite temperature in the presence of a boundary**|Manirujjaman Chowdhury, Rajesh Kumar Gupta|[2612.40847](https://arxiv.org/abs/2612.40847)|null|
+|**2026-12-24**|**Hydrodynamics of a charged phantom AdS5 brane: transport coefficients and thermodynamic instability**|Yaroslav V. Sidorov, A. Sh. Tursumbekov, S. E. Kemelzhanova, D. M. Zazulin|[2612.40756](https://arxiv.org/abs/2612.40756)|null|
 |**2026-12-23**|**The complete type decomposition of graph product von Neumann algebras**|Ian Charlesworth, David Jekel, Brent Nelson|[2612.39712](https://arxiv.org/abs/2612.39712)|null|
 |**2026-12-23**|**Double spheres, measures of eccentricity, partial isometries and tripotents**|Antonio M. Peralta, Pedro Saavedra|[2612.39683](https://arxiv.org/abs/2612.39683)|null|
 |**2026-12-23**|**Addressable T Gates on Good Quantum LDPC Codes via p-adic Chern--Simons Theory**|Yiming Li, Zimu Li, Zhengyi Han, Han Zheng, Zi-Wen Liu|[2612.39619](https://arxiv.org/abs/2612.39619)|null|
