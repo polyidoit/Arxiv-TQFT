@@ -9,6 +9,16 @@
 
 ## TQFT, Topological order, Generalized symmetry
 
+- 2026-12-28, **Domain Walls and Dynamical Chern-Simons Levels in Adjusted Higher Gauge Theory**, Hyungrok Kim, Paper: [https://arxiv.org/abs/2612.45367](https://arxiv.org/abs/2612.45367), 50 pages, 3 figures
+- 2026-12-28, **Multi-joining Quench via Inhomogeneous State Preparation and Time Evolution**, Chen Bai, Akihiro Miyata, Weibo Mao, Masahiro Nozaki, Paper: [https://arxiv.org/abs/2612.45285](https://arxiv.org/abs/2612.45285), 41+29 pages, 7 figures
+- 2026-12-28, **Why Physics Did Not Prove the Riemann Hypothesis: Lessons from 2026. Research Outlook**, E. Torrente-Lujan, Paper: [https://arxiv.org/abs/2612.45167](https://arxiv.org/abs/2612.45167)
+- 2026-12-28, **Reconstructing 2D CFT Spectra with the Iterative Modular Bootstrap**, Zechuan Zheng, Paper: [https://arxiv.org/abs/2612.45162](https://arxiv.org/abs/2612.45162), 14 pages, 1 figure, 3 tables
+- 2026-12-28, **Quantum KdV charges in Carrollian conformal field theory**, Yoshiki Fukusumi, Himanshu Parihar, Paper: [https://arxiv.org/abs/2612.45139](https://arxiv.org/abs/2612.45139), 30 pages, no figure
+- 2026-12-28, **Giant Gravitons and Ten-Dimensional Conformal Symmetry**, Frank Coronado, Shota Komatsu, Paper: [https://arxiv.org/abs/2612.44933](https://arxiv.org/abs/2612.44933), 8 pages + appendices, 1 figure
+- 2026-12-28, **Topological flat bands, fractional quantum anomalous Hall effects, and superconductivity in moire semiconductors**, Ning Mao, Ang-Kun Wu, Cheng Xu, Fan Xu, Xiaoxue Liu, Yang Zhang, Tingxin Li, Paper: [https://arxiv.org/abs/2612.44763](https://arxiv.org/abs/2612.44763)
+- 2026-12-28, **Quantum Fisher information in rotating fractional-statistics systems**, A. Rovenchak, N. Mykhailyshyn, Paper: [https://arxiv.org/abs/2612.44602](https://arxiv.org/abs/2612.44602), 11 pages, 3 figures
+- 2026-12-28, **Ortho-sets, diametral relations and von Neumann algebras**, Chi-Keung Ng, Paper: [https://arxiv.org/abs/2612.44405](https://arxiv.org/abs/2612.44405), 28 pages
+- 2026-12-27, **Infinite Heat Order and Topological Defects**, Giulia Muco, Francesco Sannino, Jessica Turner, Paper: [https://arxiv.org/abs/2612.43813](https://arxiv.org/abs/2612.43813), 57 pages, 7 figures, 9 tables
 - 2026-12-27, **A ribbon dioperadic approach to double Poisson pseudoalgebras**, Zhuyang Li, Paper: [https://arxiv.org/abs/2612.43434](https://arxiv.org/abs/2612.43434), 66 pages, 1 figure
 - 2026-12-27, **Fermionic negativity dynamics after a quench from a crosscap thermal pure state**, Hui-Huang Chen, Jun-Jie Cai, Paper: [https://arxiv.org/abs/2612.43429](https://arxiv.org/abs/2612.43429), 30 pages, 3 figures
 - 2026-12-27, **Asymptotic Spectral Geometry and Unconditional Algebraic Circuit Lower Bounds for 3D State-Sum TQFT Cobordism Contraction**, Haoqian Pan, Chunxing Yan, Paper: [https://arxiv.org/abs/2612.43106](https://arxiv.org/abs/2612.43106), 24 pages, 4 figures, 2 tables

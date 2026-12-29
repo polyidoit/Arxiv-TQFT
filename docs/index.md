@@ -2,6 +2,16 @@
 
 ## TQFT, Topological order, Generalized symmetry
 
+|**2026-12-28**|**Domain Walls and Dynamical Chern-Simons Levels in Adjusted Higher Gauge Theory**|Hyungrok Kim|[2612.45367](https://arxiv.org/abs/2612.45367)|null|
+|**2026-12-28**|**Multi-joining Quench via Inhomogeneous State Preparation and Time Evolution**|Chen Bai, Akihiro Miyata, Weibo Mao, Masahiro Nozaki|[2612.45285](https://arxiv.org/abs/2612.45285)|null|
+|**2026-12-28**|**Why Physics Did Not Prove the Riemann Hypothesis: Lessons from 2026. Research Outlook**|E. Torrente-Lujan|[2612.45167](https://arxiv.org/abs/2612.45167)|null|
+|**2026-12-28**|**Reconstructing 2D CFT Spectra with the Iterative Modular Bootstrap**|Zechuan Zheng|[2612.45162](https://arxiv.org/abs/2612.45162)|null|
+|**2026-12-28**|**Quantum KdV charges in Carrollian conformal field theory**|Yoshiki Fukusumi, Himanshu Parihar|[2612.45139](https://arxiv.org/abs/2612.45139)|null|
+|**2026-12-28**|**Giant Gravitons and Ten-Dimensional Conformal Symmetry**|Frank Coronado, Shota Komatsu|[2612.44933](https://arxiv.org/abs/2612.44933)|null|
+|**2026-12-28**|**Topological flat bands, fractional quantum anomalous Hall effects, and superconductivity in moire semiconductors**|Ning Mao, Ang-Kun Wu, Cheng Xu, Fan Xu, Xiaoxue Liu, Yang Zhang, Tingxin Li|[2612.44763](https://arxiv.org/abs/2612.44763)|null|
+|**2026-12-28**|**Quantum Fisher information in rotating fractional-statistics systems**|A. Rovenchak, N. Mykhailyshyn|[2612.44602](https://arxiv.org/abs/2612.44602)|null|
+|**2026-12-28**|**Ortho-sets, diametral relations and von Neumann algebras**|Chi-Keung Ng|[2612.44405](https://arxiv.org/abs/2612.44405)|null|
+|**2026-12-27**|**Infinite Heat Order and Topological Defects**|Giulia Muco, Francesco Sannino, Jessica Turner|[2612.43813](https://arxiv.org/abs/2612.43813)|null|
 |**2026-12-27**|**A ribbon dioperadic approach to double Poisson pseudoalgebras**|Zhuyang Li|[2612.43434](https://arxiv.org/abs/2612.43434)|null|
 |**2026-12-27**|**Fermionic negativity dynamics after a quench from a crosscap thermal pure state**|Hui-Huang Chen, Jun-Jie Cai|[2612.43429](https://arxiv.org/abs/2612.43429)|null|
 |**2026-12-27**|**Asymptotic Spectral Geometry and Unconditional Algebraic Circuit Lower Bounds for 3D State-Sum TQFT Cobordism Contraction**|Haoqian Pan, Chunxing Yan|[2612.43106](https://arxiv.org/abs/2612.43106)|null|
