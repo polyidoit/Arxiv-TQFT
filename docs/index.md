@@ -1,7 +1,17 @@
-> Automatically updated on 2026.12.28
+> Automatically updated on 2026.12.29
 
 ## TQFT, Topological order, Generalized symmetry
 
+|**2026-12-27**|**A ribbon dioperadic approach to double Poisson pseudoalgebras**|Zhuyang Li|[2612.43434](https://arxiv.org/abs/2612.43434)|null|
+|**2026-12-27**|**Fermionic negativity dynamics after a quench from a crosscap thermal pure state**|Hui-Huang Chen, Jun-Jie Cai|[2612.43429](https://arxiv.org/abs/2612.43429)|null|
+|**2026-12-27**|**Asymptotic Spectral Geometry and Unconditional Algebraic Circuit Lower Bounds for 3D State-Sum TQFT Cobordism Contraction**|Haoqian Pan, Chunxing Yan|[2612.43106](https://arxiv.org/abs/2612.43106)|null|
+|**2026-12-26**|**A Toda bracket for three-dimensional quantum cellular automata**|Bowen Yang|[2612.43078](https://arxiv.org/abs/2612.43078)|null|
+|**2026-12-26**|**Large- $N$ Treatment of Inhomogeneous Phases in the Gross-Neveu-Wilson Model at Non-Zero Charge Density**|Simon Hands|[2612.42994](https://arxiv.org/abs/2612.42994)|null|
+|**2026-12-26**|**Quantum Integrable Model for the Quantum K-theory of Grassmannians with Level Structure**|Jirui Guo|[2612.42677](https://arxiv.org/abs/2612.42677)|null|
+|**2026-12-26**|**Lattice Model Construction of 4+1D Interacting Fermionic Symmetry-Protected Topological Phases: Towards a Complete Classification**|Xing-Yu Ren, Yu-An Chen, Qing-Rui Wang, Zheng-Cheng Gu|[2612.42487](https://arxiv.org/abs/2612.42487)|null|
+|**2026-12-25**|**Partial time-reversal transformation and associated string order parameter to diagnose symmetry-protected topological phases**|Kai-Ming Zhang, Li-Xiang Cen, Jianwei Xu|[2612.42138](https://arxiv.org/abs/2612.42138)|null|
+|**2026-12-25**|**Charge-Transfer-Induced Superconductivity and Electric-Field-Driven Topological Superconducting Transition in van der Waals Heterostructure TbCl/ZrNCl**|Zhiliang Wang, Yongheng Ge, Ziyi Chen, Jinyu Zou, Gang Xu|[2612.41931](https://arxiv.org/abs/2612.41931)|null|
+|**2026-12-25**|**Emergent Spacetime as Emergent Type III $_1$ : A Free-Fermion Study**|Vaibhav Gautam, Victoria Venken, Masahito Yamazaki, Mengyang Zhang|[2612.41915](https://arxiv.org/abs/2612.41915)|null|
 |**2026-12-24**|**Spherical reduction of five-dimensional torsionless Chern-Simons gravity: eternal and evaporating BTZ black holes**|Stefan Đorđ ević|[2612.41452](https://arxiv.org/abs/2612.41452)|null|
 |**2026-12-24**|**New irrational 2d CFTs from boundary bootstrap**|Dalimil Mazáč, Zechuan Zheng|[2612.41365](https://arxiv.org/abs/2612.41365)|null|
 |**2026-12-24**|**Conformal bootstrap for Conformal Loop Ensembles**|Gefei Cai, Shengzhi Jin, Xin Sun, Baojun Wu, Zijie Zhuang|[2612.41188](https://arxiv.org/abs/2612.41188)|null|

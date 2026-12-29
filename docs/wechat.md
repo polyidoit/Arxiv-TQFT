@@ -1,4 +1,4 @@
-> Automatically updated on 2026.12.28
+> Automatically updated on 2026.12.29
 
 <details>
   <summary>Table of Contents</summary>
@@ -9,6 +9,16 @@
 
 ## TQFT, Topological order, Generalized symmetry
 
+- 2026-12-27, **A ribbon dioperadic approach to double Poisson pseudoalgebras**, Zhuyang Li, Paper: [https://arxiv.org/abs/2612.43434](https://arxiv.org/abs/2612.43434), 66 pages, 1 figure
+- 2026-12-27, **Fermionic negativity dynamics after a quench from a crosscap thermal pure state**, Hui-Huang Chen, Jun-Jie Cai, Paper: [https://arxiv.org/abs/2612.43429](https://arxiv.org/abs/2612.43429), 30 pages, 3 figures
+- 2026-12-27, **Asymptotic Spectral Geometry and Unconditional Algebraic Circuit Lower Bounds for 3D State-Sum TQFT Cobordism Contraction**, Haoqian Pan, Chunxing Yan, Paper: [https://arxiv.org/abs/2612.43106](https://arxiv.org/abs/2612.43106), 24 pages, 4 figures, 2 tables
+- 2026-12-26, **A Toda bracket for three-dimensional quantum cellular automata**, Bowen Yang, Paper: [https://arxiv.org/abs/2612.43078](https://arxiv.org/abs/2612.43078)
+- 2026-12-26, **Large- $N$ Treatment of Inhomogeneous Phases in the Gross-Neveu-Wilson Model at Non-Zero Charge Density**, Simon Hands, Paper: [https://arxiv.org/abs/2612.42994](https://arxiv.org/abs/2612.42994), 27 pages, 15 figures
+- 2026-12-26, **Quantum Integrable Model for the Quantum K-theory of Grassmannians with Level Structure**, Jirui Guo, Paper: [https://arxiv.org/abs/2612.42677](https://arxiv.org/abs/2612.42677), 34 pages
+- 2026-12-26, **Lattice Model Construction of 4+1D Interacting Fermionic Symmetry-Protected Topological Phases: Towards a Complete Classification**, Xing-Yu Ren, Yu-An Chen, Qing-Rui Wang, Zheng-Cheng Gu, Paper: [https://arxiv.org/abs/2612.42487](https://arxiv.org/abs/2612.42487), 57 pages, 16 figures, 2 tables. Code and data available at https://github.com/Phy-Ren/FSPT_AHSS
+- 2026-12-25, **Partial time-reversal transformation and associated string order parameter to diagnose symmetry-protected topological phases**, Kai-Ming Zhang, Li-Xiang Cen, Jianwei Xu, Paper: [https://arxiv.org/abs/2612.42138](https://arxiv.org/abs/2612.42138), 10 pages, 2 figures
+- 2026-12-25, **Charge-Transfer-Induced Superconductivity and Electric-Field-Driven Topological Superconducting Transition in van der Waals Heterostructure TbCl/ZrNCl**, Zhiliang Wang, Yongheng Ge, Ziyi Chen, Jinyu Zou, Gang Xu, Paper: [https://arxiv.org/abs/2612.41931](https://arxiv.org/abs/2612.41931), 5 pages, 4 figures
+- 2026-12-25, **Emergent Spacetime as Emergent Type III $_1$ : A Free-Fermion Study**, Vaibhav Gautam, Victoria Venken, Masahito Yamazaki, Mengyang Zhang, Paper: [https://arxiv.org/abs/2612.41915](https://arxiv.org/abs/2612.41915), 37 pages, 4 figures, 2 tables
 - 2026-12-24, **Spherical reduction of five-dimensional torsionless Chern-Simons gravity: eternal and evaporating BTZ black holes**, Stefan Đorđ ević, Paper: [https://arxiv.org/abs/2612.41452](https://arxiv.org/abs/2612.41452), 24 pages, 4 figures
 - 2026-12-24, **New irrational 2d CFTs from boundary bootstrap**, Dalimil Mazáč, Zechuan Zheng, Paper: [https://arxiv.org/abs/2612.41365](https://arxiv.org/abs/2612.41365), 8 pages, 3 figures, 4 tables
 - 2026-12-24, **Conformal bootstrap for Conformal Loop Ensembles**, Gefei Cai, Shengzhi Jin, Xin Sun, Baojun Wu, Zijie Zhuang, Paper: [https://arxiv.org/abs/2612.41188](https://arxiv.org/abs/2612.41188), 52 pages; preliminary version
@@ -2648,5 +2658,5 @@
 - 2018-08-06, **Quantum Field Theory of X-Cube Fracton Topological Order and Robust Degeneracy from Geometry**, Kevin Slagle, Yong Baek Kim, Paper: [https://arxiv.org/abs/1708.04619](https://arxiv.org/abs/1708.04619), 14+6 pages, 8+3 figures; v5 fixes errors in eq 44-45; talk: http://www.perimeterinstitute.ca/videos/beyond-topological-order-fractons-and-their-field-theory
 - 2020-04-28, **K3 en route From Geometry to Conformal Field Theory**, Katrin Wendland, Paper: [https://arxiv.org/abs/1503.08426](https://arxiv.org/abs/1503.08426), 39 pages, no figures; lecture notes for the author's contribution to the 2013 Summer School "Geometric, Algebraic and Topological Methods for Quantum Field Theory" in Villa de Leyva, Colombia
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
