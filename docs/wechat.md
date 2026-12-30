@@ -9,6 +9,16 @@
 
 ## TQFT, Topological order, Generalized symmetry
 
+- 2026-12-29, **Von Neumann--Day type theorems for $C^*$ -algebras with the local lifting property**, Jean Roydor, Paper: [https://arxiv.org/abs/2612.47166](https://arxiv.org/abs/2612.47166), 21 pages
+- 2026-12-29, **Uncountable Many Shades Between Sofic and Hyperlinear Groups**, Liviu P{\ua}unescu, Florin R{\ua}dulescu, Paper: [https://arxiv.org/abs/2612.47048](https://arxiv.org/abs/2612.47048)
+- 2026-12-29, **On Parameterized Families of Critical Lattice Systems**, Shuhei Ohyama, Akira Furusaki, Paper: [https://arxiv.org/abs/2612.46981](https://arxiv.org/abs/2612.46981), 41 pages, 7 figures
+- 2026-12-29, **Chiral central charge from modular flow**, Nikita Sopenko, Paper: [https://arxiv.org/abs/2612.46932](https://arxiv.org/abs/2612.46932), 16 pages, 2 figures
+- 2026-12-29, **Functional Renormalization Group Study of Sine-Gordon Type Models**, Istvan Nandori, Paper: [https://arxiv.org/abs/2612.46925](https://arxiv.org/abs/2612.46925), lecture note, 112 pages, 41 figures
+- 2026-12-29, **A liquid-crystal defect reference decodes confinement, activity, and chirality in living cell layers**, Ryo Ienaga, Hiroki Matsukiyo, Kazusa Beppu, Jun-ichi Fukuda, Yusuke T. Maeda, Paper: [https://arxiv.org/abs/2612.46807](https://arxiv.org/abs/2612.46807), Main text 38 pages, 5 figures; Supplementary material 23 pages, 11 figures, 3 tables
+- 2026-12-29, **When the half-smash product is closed**, Lennert De Baecke, Tim Van der Linden, Paper: [https://arxiv.org/abs/2612.46780](https://arxiv.org/abs/2612.46780), 25 pages
+- 2026-12-29, **Quantum Global Symmetry Constraints Equal Classical Subsystem Symmetries**, Kshitij V. Sharma, Vijay B. Shenoy, Paper: [https://arxiv.org/abs/2612.46754](https://arxiv.org/abs/2612.46754), 7 pages, 2 figures and Supplemental material (11 pages)
+- 2026-12-29, **Interlayer vortex pairs drive the Berezinskii-Kosterlitz-Thouless transition in the XY bilayer model**, A. Ponticelli, L. Salasnich, A. De Candia, G. De Filippis, V. Cataudella, C. A. Perroni, Paper: [https://arxiv.org/abs/2612.46676](https://arxiv.org/abs/2612.46676), 6 pages, 4 figures; Supplemental Material: 5 pages, 1 figure
+- 2026-12-29, **Fundamental limits on locality-preserving logical gates of quantum codes**, Koki Ehara, Junichi Haruna, Paper: [https://arxiv.org/abs/2612.46273](https://arxiv.org/abs/2612.46273), 7 pages, 2 figures; Supplemental Material: 24 pages, 9 figures
 - 2026-12-28, **Domain Walls and Dynamical Chern-Simons Levels in Adjusted Higher Gauge Theory**, Hyungrok Kim, Paper: [https://arxiv.org/abs/2612.45367](https://arxiv.org/abs/2612.45367), 50 pages, 3 figures
 - 2026-12-28, **Multi-joining Quench via Inhomogeneous State Preparation and Time Evolution**, Chen Bai, Akihiro Miyata, Weibo Mao, Masahiro Nozaki, Paper: [https://arxiv.org/abs/2612.45285](https://arxiv.org/abs/2612.45285), 41+29 pages, 7 figures
 - 2026-12-28, **Why Physics Did Not Prove the Riemann Hypothesis: Lessons from 2026. Research Outlook**, E. Torrente-Lujan, Paper: [https://arxiv.org/abs/2612.45167](https://arxiv.org/abs/2612.45167)

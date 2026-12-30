@@ -2,6 +2,16 @@
 
 ## TQFT, Topological order, Generalized symmetry
 
+|**2026-12-29**|**Von Neumann--Day type theorems for $C^*$ -algebras with the local lifting property**|Jean Roydor|[2612.47166](https://arxiv.org/abs/2612.47166)|null|
+|**2026-12-29**|**Uncountable Many Shades Between Sofic and Hyperlinear Groups**|Liviu P{\ua}unescu, Florin R{\ua}dulescu|[2612.47048](https://arxiv.org/abs/2612.47048)|null|
+|**2026-12-29**|**On Parameterized Families of Critical Lattice Systems**|Shuhei Ohyama, Akira Furusaki|[2612.46981](https://arxiv.org/abs/2612.46981)|null|
+|**2026-12-29**|**Chiral central charge from modular flow**|Nikita Sopenko|[2612.46932](https://arxiv.org/abs/2612.46932)|null|
+|**2026-12-29**|**Functional Renormalization Group Study of Sine-Gordon Type Models**|Istvan Nandori|[2612.46925](https://arxiv.org/abs/2612.46925)|null|
+|**2026-12-29**|**A liquid-crystal defect reference decodes confinement, activity, and chirality in living cell layers**|Ryo Ienaga, Hiroki Matsukiyo, Kazusa Beppu, Jun-ichi Fukuda, Yusuke T. Maeda|[2612.46807](https://arxiv.org/abs/2612.46807)|null|
+|**2026-12-29**|**When the half-smash product is closed**|Lennert De Baecke, Tim Van der Linden|[2612.46780](https://arxiv.org/abs/2612.46780)|null|
+|**2026-12-29**|**Quantum Global Symmetry Constraints Equal Classical Subsystem Symmetries**|Kshitij V. Sharma, Vijay B. Shenoy|[2612.46754](https://arxiv.org/abs/2612.46754)|null|
+|**2026-12-29**|**Interlayer vortex pairs drive the Berezinskii-Kosterlitz-Thouless transition in the XY bilayer model**|A. Ponticelli, L. Salasnich, A. De Candia, G. De Filippis, V. Cataudella, C. A. Perroni|[2612.46676](https://arxiv.org/abs/2612.46676)|null|
+|**2026-12-29**|**Fundamental limits on locality-preserving logical gates of quantum codes**|Koki Ehara, Junichi Haruna|[2612.46273](https://arxiv.org/abs/2612.46273)|null|
 |**2026-12-28**|**Domain Walls and Dynamical Chern-Simons Levels in Adjusted Higher Gauge Theory**|Hyungrok Kim|[2612.45367](https://arxiv.org/abs/2612.45367)|null|
 |**2026-12-28**|**Multi-joining Quench via Inhomogeneous State Preparation and Time Evolution**|Chen Bai, Akihiro Miyata, Weibo Mao, Masahiro Nozaki|[2612.45285](https://arxiv.org/abs/2612.45285)|null|
 |**2026-12-28**|**Why Physics Did Not Prove the Riemann Hypothesis: Lessons from 2026. Research Outlook**|E. Torrente-Lujan|[2612.45167](https://arxiv.org/abs/2612.45167)|null|
