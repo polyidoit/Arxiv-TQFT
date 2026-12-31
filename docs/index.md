@@ -2,6 +2,16 @@
 
 ## TQFT, Topological order, Generalized symmetry
 
+|**2026-12-30**|**Agentic exploration of topological quantum matter**|Qicheng Tang, Liangdong Hu, Naixu Guo, Wei Zhu, Jiaqi Cai|[2612.49146](https://arxiv.org/abs/2612.49146)|null|
+|**2026-12-30**|**When Do Topological $\mathbb Z_N$ CSS Codes Decompose into Toric Codes?**|Hao Song|[2612.49127](https://arxiv.org/abs/2612.49127)|null|
+|**2026-12-30**|**Enhanced and Asymptotic Symmetries from Higher Gauging and Condensation Defects**|Fabio Apruzzi, Danilo Bonaccorso, Nicola Dondi|[2612.49040](https://arxiv.org/abs/2612.49040)|null|
+|**2026-12-30**|**The Odd-Intrinsic-Parity Sector of High-Energy Meson Scattering in Holographic QCD**|Jyotirmoy Barman, Ung Nguyen, Jasper Nongmaithem, Bartosz Pyszkowski|[2612.49025](https://arxiv.org/abs/2612.49025)|null|
+|**2026-12-30**|**Evidence for Vogel's universality in two-dimensional Yang-Mills theory**|M. Chepurnoi, A. Mironov, A. Morozov, M. Sharov|[2612.48961](https://arxiv.org/abs/2612.48961)|null|
+|**2026-12-30**|**Elliptic Bethe vacua and S-duality**|Peng Cheng, Cyril Closset, Raquel Izquierdo Garcia, Adam Keyes|[2612.48953](https://arxiv.org/abs/2612.48953)|null|
+|**2026-12-30**|**Module categories for vertex superalgebras with a large centre and generic semisimplicity**|Thomas Creutzig, Andrea E. V. Ferrari, Aiden Suter|[2612.48863](https://arxiv.org/abs/2612.48863)|null|
+|**2026-12-30**|**Dissipative fractonic gauge theories**|Stephen Angus, Yuji Hirono, Genki Yoshimura|[2612.48684](https://arxiv.org/abs/2612.48684)|null|
+|**2026-12-30**|**Higher-Form Fermionic Symmetry-Protected Topological Phases: Lattice Models, Complete Classification, and Stacking Rules**|Weizhen Jia, Xing-Yu Ren, Hao-Ran Zhang, Shuo Yang, Qing-Rui Wang, Zheng-Cheng Gu|[2612.48683](https://arxiv.org/abs/2612.48683)|null|
+|**2026-12-30**|**Conformal Embeddings from the Magic Triangle at Negative Levels**|Kimyeong Lee, Kaiwen Sun|[2612.48679](https://arxiv.org/abs/2612.48679)|null|
 |**2026-12-29**|**Von Neumann--Day type theorems for $C^*$ -algebras with the local lifting property**|Jean Roydor|[2612.47166](https://arxiv.org/abs/2612.47166)|null|
 |**2026-12-29**|**Uncountable Many Shades Between Sofic and Hyperlinear Groups**|Liviu P{\ua}unescu, Florin R{\ua}dulescu|[2612.47048](https://arxiv.org/abs/2612.47048)|null|
 |**2026-12-29**|**On Parameterized Families of Critical Lattice Systems**|Shuhei Ohyama, Akira Furusaki|[2612.46981](https://arxiv.org/abs/2612.46981)|null|
