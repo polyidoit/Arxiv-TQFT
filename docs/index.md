@@ -2,6 +2,16 @@
 
 ## TQFT, Topological order, Generalized symmetry
 
+|**2026-12-31**|**Bootstrapping 2d unitary rational CFTs**|Ning Su|[2612.51149](https://arxiv.org/abs/2612.51149)|null|
+|**2026-12-31**|**Cauchy completeness and dualizability in higher category theory**|David Reutter, Markus Zetto|[2612.51052](https://arxiv.org/abs/2612.51052)|null|
+|**2026-12-31**|**Chiral primary growth and Virasoro symmetry in two dimensions**|Peng-Xiang Hao, Zhe-fei Yu|[2612.50935](https://arxiv.org/abs/2612.50935)|null|
+|**2026-12-31**|**Arbitrarily large primary gaps in generic bosonic chiral algebras**|Zhe-fei Yu, Peng-Xiang Hao|[2612.50906](https://arxiv.org/abs/2612.50906)|null|
+|**2026-12-31**|**Uniform stability of self-correcting quantum memories**|Arthur S. Morris, Daniel Malz|[2612.50839](https://arxiv.org/abs/2612.50839)|null|
+|**2026-12-31**|**How to Build a Commuting Projector Model**|Toshinori P. Takama, Andrea Grigoletto, Kantaro Ohmori|[2612.50749](https://arxiv.org/abs/2612.50749)|null|
+|**2026-12-31**|**Induced representations of operator spaces: The discrete case II**|David P. Blecher|[2612.50685](https://arxiv.org/abs/2612.50685)|null|
+|**2026-12-31**|**Optimal Size and Lifetime of the Two-Dimensional Toric Code at Low Temperature**|Qixiang Zhang, Zibo Miao|[2612.50631](https://arxiv.org/abs/2612.50631)|null|
+|**2026-12-31**|**EDHamPy: a parallel computing package of exact diagonalization with applications to fractional topological order**|Xin Lu, Yifei Guan, Lichen Yu, Min Li, Yanran Shi, Jianpeng Liu|[2612.50628](https://arxiv.org/abs/2612.50628)|null|
+|**2026-12-31**|**Line and surface defects in the interacting $\mathrm{O}(N)$ model at finite temperature**|Yucheng Li, Haruki Nakayama, Tatsuma Nishioka|[2612.50618](https://arxiv.org/abs/2612.50618)|null|
 |**2026-12-30**|**Agentic exploration of topological quantum matter**|Qicheng Tang, Liangdong Hu, Naixu Guo, Wei Zhu, Jiaqi Cai|[2612.49146](https://arxiv.org/abs/2612.49146)|null|
 |**2026-12-30**|**When Do Topological $\mathbb Z_N$ CSS Codes Decompose into Toric Codes?**|Hao Song|[2612.49127](https://arxiv.org/abs/2612.49127)|null|
 |**2026-12-30**|**Enhanced and Asymptotic Symmetries from Higher Gauging and Condensation Defects**|Fabio Apruzzi, Danilo Bonaccorso, Nicola Dondi|[2612.49040](https://arxiv.org/abs/2612.49040)|null|

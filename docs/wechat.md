@@ -9,6 +9,16 @@
 
 ## TQFT, Topological order, Generalized symmetry
 
+- 2026-12-31, **Bootstrapping 2d unitary rational CFTs**, Ning Su, Paper: [https://arxiv.org/abs/2612.51149](https://arxiv.org/abs/2612.51149), 15 pages, 2 figures, 7 tables
+- 2026-12-31, **Cauchy completeness and dualizability in higher category theory**, David Reutter, Markus Zetto, Paper: [https://arxiv.org/abs/2612.51052](https://arxiv.org/abs/2612.51052), 57 pages
+- 2026-12-31, **Chiral primary growth and Virasoro symmetry in two dimensions**, Peng-Xiang Hao, Zhe-fei Yu, Paper: [https://arxiv.org/abs/2612.50935](https://arxiv.org/abs/2612.50935), 63 pages, 2 tables
+- 2026-12-31, **Arbitrarily large primary gaps in generic bosonic chiral algebras**, Zhe-fei Yu, Peng-Xiang Hao, Paper: [https://arxiv.org/abs/2612.50906](https://arxiv.org/abs/2612.50906), 39 pages
+- 2026-12-31, **Uniform stability of self-correcting quantum memories**, Arthur S. Morris, Daniel Malz, Paper: [https://arxiv.org/abs/2612.50839](https://arxiv.org/abs/2612.50839), 74+7 pages, 16 figures
+- 2026-12-31, **How to Build a Commuting Projector Model**, Toshinori P. Takama, Andrea Grigoletto, Kantaro Ohmori, Paper: [https://arxiv.org/abs/2612.50749](https://arxiv.org/abs/2612.50749), 288 pages, a huge number of figures
+- 2026-12-31, **Induced representations of operator spaces: The discrete case II**, David P. Blecher, Paper: [https://arxiv.org/abs/2612.50685](https://arxiv.org/abs/2612.50685), 42 pages
+- 2026-12-31, **Optimal Size and Lifetime of the Two-Dimensional Toric Code at Low Temperature**, Qixiang Zhang, Zibo Miao, Paper: [https://arxiv.org/abs/2612.50631](https://arxiv.org/abs/2612.50631), 28 pages, 2 figures, 5 tables
+- 2026-12-31, **EDHamPy: a parallel computing package of exact diagonalization with applications to fractional topological order**, Xin Lu, Yifei Guan, Lichen Yu, Min Li, Yanran Shi, Jianpeng Liu, Paper: [https://arxiv.org/abs/2612.50628](https://arxiv.org/abs/2612.50628), 20 pages, 6 figures, 3 tables. The source code will be made public when the manuscript is accepted for publication
+- 2026-12-31, **Line and surface defects in the interacting $\mathrm{O}(N)$ model at finite temperature**, Yucheng Li, Haruki Nakayama, Tatsuma Nishioka, Paper: [https://arxiv.org/abs/2612.50618](https://arxiv.org/abs/2612.50618), 57+17 pages, 8 figures, 12 tables
 - 2026-12-30, **Agentic exploration of topological quantum matter**, Qicheng Tang, Liangdong Hu, Naixu Guo, Wei Zhu, Jiaqi Cai, Paper: [https://arxiv.org/abs/2612.49146](https://arxiv.org/abs/2612.49146), 46 pages, 5 figures, 2 tables, including Methods and Supplementary Information. Comments are welcome
 - 2026-12-30, **When Do Topological $\mathbb Z_N$ CSS Codes Decompose into Toric Codes?**, Hao Song, Paper: [https://arxiv.org/abs/2612.49127](https://arxiv.org/abs/2612.49127), 7+31 pages, 2 figures
 - 2026-12-30, **Enhanced and Asymptotic Symmetries from Higher Gauging and Condensation Defects**, Fabio Apruzzi, Danilo Bonaccorso, Nicola Dondi, Paper: [https://arxiv.org/abs/2612.49040](https://arxiv.org/abs/2612.49040), 48 pages, 9 figures
